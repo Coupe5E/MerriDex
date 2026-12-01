@@ -10,10 +10,10 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
 
 <p align="center">
   <a href="https://github.com/Coupe5E/MerriDex/releases/latest/download/MeeriDEX-Setup.exe"><img src="docs/assets/windows-download.svg" alt="MeeriDEX für Windows installieren – Setup" width="280"></a>
-  <a href="https://github.com/Coupe5E/MerriDex/releases/download/companion-v2.0.10/MeeriDex-Companion-2.0.10-test.apk"><img src="docs/assets/android-download.svg" alt="MeeriDex Companion für Android herunterladen – Test-APK" width="280"></a>
+  <a href="https://github.com/Coupe5E/MerriDex/releases/download/companion-v2.0.11/MeeriDex-Companion-2.0.11-test.apk"><img src="docs/assets/android-download.svg" alt="MeeriDex Companion für Android herunterladen – Test-APK" width="280"></a>
 </p>
 
-**Aktuelle Downloads:** Windows **2.0.14** · Android **2.0.10**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
+**Aktuelle Downloads:** Windows **2.0.15** · Android **2.0.11**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
 
 | Am Windows-PC einziehen | Auf Android loslegen |
 | --- | --- |
@@ -34,7 +34,7 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
 
 **Voraussetzungen:** Windows 10/11 mit .NET Framework 4.8 oder passender neuerer 4.x-Laufzeit · Android ab 8.0. **Beide Programme sind kostenlos. Windows benötigt die vorhandene persönliche Aktivierung; Android kommt ohne Aktivierung aus.** Companion ist eine Testversion außerhalb des Play Stores.
 
-[Windows-Installer / Releasehinweise](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.10) · [.NET von Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-offline-installer)
+[Windows-Installer / Releasehinweise](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.11) · [.NET von Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-offline-installer)
 
 **Ausführliche Installationsanleitung:** [Windows Schritt für Schritt](docs/Handbuch.md#desktop-installieren-und-aktualisieren) · [SmartScreen-Hilfe](docs/Handbuch.md#windows-smartscreen-beim-download-oder-start) · [Android Schritt für Schritt & Warnmeldungen](docs/Handbuch.md#android-installieren--schritt-für-schritt) · [Windows 7](docs/Handbuch.md#hinweis-zu-windows-7)
 
@@ -52,6 +52,12 @@ Bei Windows-Versionen bis 1.9.15 den aktuellen Installer einmal manuell herunter
 </details>
 
 ---
+
+## Neu in Windows 2.0.15 und Companion 2.0.11
+
+**Ein Meeri geht auf Reisen:** Tierprofile als `.meeri`-Reisepäckchen mit ausgewählten Fotos und Vorfahren weitergeben – mit Vorschau und Zuordnung beim Empfänger. Dazu kommen Zuchtbuchnummern, anpassbare Tierlisten, gemeinsame Jungtier-Erfassung, Wurffoto-Vorschauen und der Pixelkalender **Erinnerungen & Events** mit Vereinsfiltern. Android erhält besser lesbare Eingaben und ausführlichere Sync-Hilfe; Windows außerdem drei A4-Stammbaumvorlagen und direkten MeeriPro-Datenbankimport.
+
+[Windows-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/v2.0.15) · [Android-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.11) · [Tierpakete und neue Funktionen im Handbuch](docs/Handbuch.md#tierpakete-meeris-weitergeben)
 
 ## Ein Blick in dein Meeri-Nest
 
@@ -75,7 +81,7 @@ Bei Windows-Versionen bis 1.9.15 den aktuellen Installer einmal manuell herunter
 | **Abgabe & MeeriHimmel** | Ausgezogene Tiere mit Datum, Kontaktangaben und optionalem Verkaufspreis verwalten. Bearbeitbare Abgabemappen mit Geburtsurkunde, Schutzvertragsvorlage und Futterliste als PDF erstellen. Verstorbene Meeris behalten ihr Profil, ihre Fotos und ihren Platz im Stammbaum. |
 | **Züchterprofil** | Zuchtname, Ort, Kontakte und ein eigenes Logo hinterlegen; Vorgaben für neue Tiere übernehmen. |
 | **Adressbuch & Vorschläge** | Züchterkontakte und zugehörige Käufe und Verkäufe ansehen, Kontakte bei der Abgabe auswählen und mit Companion abgleichen. Gespeicherte Zuchtnamen, Orte und Kostenbezeichnungen beim Tippen wiederverwenden. |
-| **Sicherungen & Import** | Unter **Optionen → Import & Export**: ZIP-Sicherungen, Excel-Import/-Export und MeeriPro-Übernahme aus `.backup`, `.back3up` oder ZIP. Vor Programmupdates erstellt MeeriDEX automatisch eine ZIP- und eine Excel-Sicherung. |
+| **Sicherungen & Import** | Unter **Optionen → Import & Export**: ZIP-Sicherungen, Excel-Import/-Export und MeeriPro-Übernahme aus `.backup`, `.back3up`, direkten MeeriPro-Datenbanken oder ZIP. Vor Programmupdates erstellt MeeriDEX automatisch eine ZIP- und eine Excel-Sicherung. |
 | **Pixel-Meeris & kleine Extras** | Passende Rassen- und Farbbilder, bis zu vier eigene Meeris mit Namen im Kopfbereich, pixelige „So geht’s“-Sprechblasen und eine abschaltbare Kötelparty. |
 
 **Eigene Tiere gehören unter „Meine Meeris“.** „Tiere für den Stammbaum“ ist für Vorfahren und andere Tiere außerhalb deines aktuellen Bestands gedacht. [Mehr zur Familie und zum Stammbaum](docs/Handbuch.md#eigene-tiere-und-stammbaum-richtig-anlegen)
