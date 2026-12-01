@@ -1,6 +1,6 @@
-﻿# MeeriDEX · Handbuch und Hilfe
+# MeeriDEX · Handbuch und Hilfe
 
-[Zurück zur Startseite](../README.md) · [Windows herunterladen](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android herunterladen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.0)
+[Zurück zur Startseite](../README.md) · [Windows herunterladen](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android herunterladen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.11)
 
 Hier findest du die ausführlichen Installationsschritte und Hilfen. Die kurze Vorstellung und alle Downloads stehen auf der Startseite.
 
@@ -14,6 +14,7 @@ Hier findest du die ausführlichen Installationsschritte und Hilfen. Die kurze V
 - [Würfe](#würfe-auf-pc-und-android) · [Abgabe](#abgabe-übernehmende-personen-und-zuchten) · [MeeriHimmel](#meerihimmel)
 - [Zuchtlogo](#eigenes-zuchtlogo) · [Chipnummer/TASSO](#chipnummer-prüfen-und-bei-tasso-registrieren) · [MeeriPro3-Import](#meeripro3-datei-oder-zip-übernehmen)
 - [Genstatus und Zucht-Favoriten](#genstatus-herkunft-und-zucht-favoriten)
+- [Tierpakete](#tierpakete-meeris-weitergeben) · [Kalender, Listen und Wurf-Nest](#neues-wurf-nest-kalender-und-tierlisten)
 - [Problem melden](#problem-melden)
 
 ## Windows · Einziehen und Aktualisieren
@@ -107,7 +108,7 @@ Ab 1.7.4 öffnet eine fehlgeschlagene Online-Aktivierung einen Diagnose-Dialog m
 
 ### Android installieren – Schritt für Schritt
 
-1. Diese GitHub-Seite **auf dem Android-Handy** öffnen und zum [Companion-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.0) wechseln.
+1. Diese GitHub-Seite **auf dem Android-Handy** öffnen und zum [Companion-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.11) wechseln.
 2. **Assets** aufklappen und die Datei **`MeeriDex-Companion-0.8.5-test.apk`** laden. Nicht die `.sha256`-Datei und nicht „Source code“ wählen.
 3. Die heruntergeladene APK über die Downloadmeldung oder die Dateien-App im Ordner **Downloads** öffnen.
 4. Meldet Android, dass diese Quelle keine Apps installieren darf, über die angezeigten **Einstellungen** die Installation für genau den verwendeten Browser oder die Dateien-App erlauben. Die Einstellung heißt je nach Gerät **Unbekannte Apps installieren** oder **Aus dieser Quelle zulassen**; häufig unter **Einstellungen → Apps → Spezieller App-Zugriff**. Nur für eine bewusst gewählte vertrauenswürdige Quelle freigeben. Hersteller und Android-Version können andere Bezeichnungen verwenden.
@@ -381,3 +382,29 @@ Ein Widerspruch fordert zum Prüfen der Codes und Elternzuordnung auf; er beweis
 
 
 Die gemeinsame Bildsammlung enthält 169 zugeordnete Farbvarianten, darunter 35 neu eingebundene Motive vom 01.–04.11.2026. Windows und Android verwenden dieselben PNGs und Zuordnungen. Das Bild zum freien Namen „Brindle Blau-Creme“ ergänzt keine Katalogfarbe und keine Genformel.
+
+
+## Tierpakete: Meeris weitergeben
+
+Ab MeeriDEX 2.0.15 / Companion 2.0.11 können ausgewählte Tiere als `.meeri`-Datei weitergegeben werden. Beide Seiten benötigen die Paketfunktion. Erstellen oder Versenden ändert keinen eigenen Abgabestatus.
+
+**Windows:** Im Profil oder Rechtsklickmenü **Meeri weitergeben**. Unter **Optionen → Import & Export** stehen **Tierpaket weitergeben** für die Mehrfachauswahl und **Tierpaket auspacken** bereit. Datei speichern und selbst an den gewünschten Empfänger weitergeben.
+
+**Android:** Im Profil **Meeri weitergeben** oder im Menü unter **Meeri-Werkzeuge** mehrere Tiere auswählen. Anschließend **Teilen** für die eigene App-Auswahl oder **Datei speichern** verwenden. Empfangene Dateien mit **Tierpaket auspacken** über die System-Dateiauswahl öffnen. Nichts wird automatisch versendet.
+
+Vorfahren und Fotos sind zunächst an; Gewichtsverlauf, Auszeichnungen und Notizen zunächst aus. Letztere gelten nur für die ausdrücklich ausgewählten Haupttiere. Vorfahren reisen ohne Notizen. Finanzdaten, Käuferadressen, Adressbuchkontakte, Gesundheitsverlauf, Erinnerungen, Würfe und Verpaarungen bleiben draußen. Freie Notizen können private Angaben oder ursprüngliche Importdaten enthalten; diese Auswahl bewusst prüfen.
+
+Die Importvorschau zeigt **Neu anlegen**, **Behalten**, **Ergänzen** und **Auslassen**. Gleiche ID, Chip oder Name/Geburtstag sind Zuordnungsvorschläge. **Ergänzen** füllt Lücken und fügt fehlende Fotos, Gewichte und Auszeichnungen hinzu; bekannte Angaben und Bestandszuordnung bleiben erhalten. Bei bereits vorhandener ID erzeugt **Neu anlegen** ausdrücklich ein zusätzliches Profil. Neue Vorfahren werden Stammbaumtiere, die Aufnahme neuer Haupttiere in Meine Meeris ist wählbar. Ausgelassene Eltern bleiben bei neuen Tieren offen.
+
+Vor Übernahme bestätigen. Windows erstellt ZIP und Excel; Android eine lokale SQLite-Sicherung. Ein Fehler rollt den gesamten Datenimport zurück. Danach ist der normale WLAN-Abgleich zwischen den eigenen Geräten möglich. Ein Paket ersetzt keine vollständige Karteisicherung.
+
+## Neues Wurf-Nest, Kalender und Tierlisten
+
+- **Würfe:** Mit Jahreskacheln beginnen, danach Würfe mit Wurffoto-Vorschau öffnen. Nach dem Anlegen öffnet sich die gemeinsame Jungtiermaske; sie ist auch später je Wurf verfügbar. Vorläufige Namen sind möglich. Jungtier im Wurf, Meine Meeris oder Zur Abgabe bestimmen die Zuordnung; Zur Abgabe bedeutet noch keinen Verkauf.
+- **Windows-Tabelle:** Spalten durch Ziehen verschieben und per Rechtsklick auf den Tabellenkopf auswählen. Sichtbarkeit, Reihenfolge, Breite und Sortierung werden gespeichert. Die Standardansicht setzt die Darstellung zurück, nicht die Tierdaten.
+- **Android-Liste:** Menü → Meeri-Werkzeuge → Liste anpassen. Bis zu vier Zusatzangaben und Sortierung wählen. Favoriten bleiben vorn.
+- **ZuchtbuchNr.:** Optionales Textfeld, führende Nullen bleiben erhalten. Die Nummer erscheint auch hinter den Namen in der alphabetischen Elternauswahl. Für den WLAN-Abgleich neuer Angaben beide Geräte aktualisieren.
+- **Erinnerungen & Events:** Monatskalender und Tagesübersicht. Unterstützte öffentliche Vereinsquellen aktualisieren und einzeln ein-/ausblenden. Bei weiteren Vereinen führt ein Link zur Terminseite. Kein Anspruch auf vollständige Vereinsabdeckung; vorläufige/abgesagte Termine und Quellenfehler beachten. Kein Hintergrundalarm bei geschlossener Anwendung.
+- **WLAN-Hilfe:** In Companion Verbindung prüfen beziehungsweise die letzte Sync-Fehlermeldung im Menü öffnen. Phase, Speicherstand und bereinigte Details helfen beim Eingrenzen. Ein Timeout allein beweist weder Firewall noch Router als Ursache.
+- **A4-Vorlage:** Pixel-Klassiker, Familienlinien oder Zuchturkunde im A4-Dialog wählen. Inhalt und bisherige Zusatzseiten bleiben konfigurierbar.
+- **MeeriPro-Datenbank:** Zusätzlich .db/.sqlite/.sqlite3 direkt oder im ZIP auswählen. Nur passende MeeriPro-Tabellen werden unterstützt. MeeriPro vor dem Kopieren schließen; bei nichtleeren WAL-/Journal-Dateien eine vollständige Sicherung erstellen und die Zusatzdateien nicht löschen. Fotoreferenzen benötigen die tatsächlichen Bilder im zugehörigen Bildordner.
