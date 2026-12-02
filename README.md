@@ -10,10 +10,10 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
 
 <p align="center">
   <a href="https://github.com/Coupe5E/MerriDex/releases/latest/download/MeeriDEX-Setup.exe"><img src="docs/assets/windows-download.svg" alt="MeeriDEX für Windows installieren – Setup" width="280"></a>
-  <a href="https://github.com/Coupe5E/MerriDex/releases/download/companion-v2.0.13/MeeriDex-Companion-2.0.13-test.apk"><img src="docs/assets/android-download.svg" alt="MeeriDex Companion für Android herunterladen – Test-APK" width="280"></a>
+  <a href="https://github.com/Coupe5E/MerriDex/releases/download/companion-v2.0.14/MeeriDex-Companion-2.0.14-test.apk"><img src="docs/assets/android-download.svg" alt="MeeriDex Companion für Android herunterladen – Test-APK" width="280"></a>
 </p>
 
-**Aktuelle Downloads:** Windows **2.0.16** · Android **2.0.13**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
+**Aktuelle Downloads:** Windows **2.0.17** · Android **2.0.14**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
 
 | Am Windows-PC einziehen | Auf Android loslegen |
 | --- | --- |
@@ -34,7 +34,7 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
 
 **Voraussetzungen:** Windows 10/11 mit .NET Framework 4.8 oder passender neuerer 4.x-Laufzeit · Android ab 8.0. **Beide Programme sind kostenlos. Windows benötigt die vorhandene persönliche Aktivierung; Android kommt ohne Aktivierung aus.** Companion ist eine Testversion außerhalb des Play Stores.
 
-[Windows-Installer / Releasehinweise](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.13) · [.NET von Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-offline-installer)
+[Windows-Installer / Releasehinweise](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.14) · [.NET von Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-offline-installer)
 
 **Ausführliche Installationsanleitung:** [Windows Schritt für Schritt](docs/Handbuch.md#desktop-installieren-und-aktualisieren) · [SmartScreen-Hilfe](docs/Handbuch.md#windows-smartscreen-beim-download-oder-start) · [Android Schritt für Schritt & Warnmeldungen](docs/Handbuch.md#android-installieren--schritt-für-schritt) · [Windows 7](docs/Handbuch.md#hinweis-zu-windows-7)
 
@@ -53,15 +53,13 @@ Bei Windows-Versionen bis 1.9.15 den aktuellen Installer einmal manuell herunter
 
 ---
 
-## Neu in Windows 2.0.16 und Companion 2.0.13
+## Neu in Windows 2.0.17 und Companion 2.0.14
 
-**Android-Fix:** Fotos an bestehenden Würfen lassen sich auch mit älteren gespeicherten Farbvorlagen ergänzen und entfernen. Die Farbangaben bleiben erhalten; Jungtierprofile werden dafür nicht benötigt.
+**Alles rund um die kleinen Pfötchen:** Windows fasst Erfassen, Zuordnung und den Zugang zu Profilen/Fotos unter **Jungtiere verwalten** zusammen. Die Wurfanlage und Konfliktprüfung wurden verbessert; Eingaben bleiben bei Speicherfehlern offen. Eine Verpaarung wird nur mit ausdrücklich gewähltem Trenntermin beendet.
 
-**Weiterhin dabei: ein freiwilliges Gürkchen-Fenster** mit Spendendose, 14-Tage-Abstand und dauerhaftem Abschalten. Vorschau und Schalter stehen in den Einstellungen; MeeriDEX bleibt kostenlos.
+**Zuchtbuchnummer schon vergeben?** Windows und Android nennen beim Neuvergeben oder Ändern die betroffenen Meeris. **Nummer prüfen** oder bewusst **Trotzdem speichern** – auch beim gemeinsamen Erfassen der Jungtiere. Bestehende unveränderte Angaben bleiben nutzbar.
 
-**Weiterhin dabei – ein Meeri geht auf Reisen:** Tierprofile als `.meeri`-Reisepäckchen mit ausgewählten Fotos und Vorfahren weitergeben – mit Vorschau und Zuordnung beim Empfänger. Dazu kommen Zuchtbuchnummern, anpassbare Tierlisten, gemeinsame Jungtier-Erfassung, Wurffoto-Vorschauen und der Pixelkalender **Erinnerungen & Events** mit Vereinsfiltern. Android erhält besser lesbare Eingaben und ausführlichere Sync-Hilfe; Windows außerdem drei A4-Stammbaumvorlagen und direkten MeeriPro-Datenbankimport.
-
-[Windows-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/v2.0.16) · [Android-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.13) · [Tierpakete und neue Funktionen im Handbuch](docs/Handbuch.md#tierpakete-meeris-weitergeben)
+[Windows-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/v2.0.17) · [Android-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.14) · [Handbuch](docs/Handbuch.md)
 
 ## Ein Blick in dein Meeri-Nest
 
@@ -176,4 +174,4 @@ MeeriDEX und Companion sind **Closed Source**. Dieses öffentliche Repository is
 
 Die ältere Schreibweise in der GitHub-Adresse bleibt wegen der Update-Kompatibilität erhalten.
 
-*Stand: 01.12.2026 · Windows 2.0.16 · Companion 2.0.13 · [Alle Releases](https://github.com/Coupe5E/MerriDex/releases)*
+*Stand: 02.12.2026 · Windows 2.0.17 · Companion 2.0.14 · [Alle Releases](https://github.com/Coupe5E/MerriDex/releases)*
