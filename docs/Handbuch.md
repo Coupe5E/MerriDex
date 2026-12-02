@@ -1,6 +1,6 @@
 # MeeriDEX · Handbuch und Hilfe
 
-[Zurück zur Startseite](../README.md) · [Windows herunterladen](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android herunterladen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.13)
+[Zurück zur Startseite](../README.md) · [Windows herunterladen](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android herunterladen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.14)
 
 Hier findest du die ausführlichen Installationsschritte und Hilfen. Die kurze Vorstellung und alle Downloads stehen auf der Startseite.
 
@@ -108,7 +108,7 @@ Ab 1.7.4 öffnet eine fehlgeschlagene Online-Aktivierung einen Diagnose-Dialog m
 
 ### Android installieren – Schritt für Schritt
 
-1. Diese GitHub-Seite **auf dem Android-Handy** öffnen und zum [Companion-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.13) wechseln.
+1. Diese GitHub-Seite **auf dem Android-Handy** öffnen und zum [Companion-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.14) wechseln.
 2. **Assets** aufklappen und die Datei **`MeeriDex-Companion-0.8.5-test.apk`** laden. Nicht die `.sha256`-Datei und nicht „Source code“ wählen.
 3. Die heruntergeladene APK über die Downloadmeldung oder die Dateien-App im Ordner **Downloads** öffnen.
 4. Meldet Android, dass diese Quelle keine Apps installieren darf, über die angezeigten **Einstellungen** die Installation für genau den verwendeten Browser oder die Dateien-App erlauben. Die Einstellung heißt je nach Gerät **Unbekannte Apps installieren** oder **Aus dieser Quelle zulassen**; häufig unter **Einstellungen → Apps → Spezieller App-Zugriff**. Nur für eine bewusst gewählte vertrauenswürdige Quelle freigeben. Hersteller und Android-Version können andere Bezeichnungen verwenden.
@@ -420,3 +420,10 @@ Mit **Bitte nicht mehr automatisch erinnern** wird sie dauerhaft abgeschaltet. W
 ### Wurffotos und ältere Farbangaben
 
 Companion 2.0.13 kann Wurffotos auch dann speichern und entfernen, wenn zum Wurf nur Statistik und Eltern erfasst sind. Unveränderte ältere Farbvorlagen der vorhandenen Tiere bleiben erhalten und blockieren die Fotoänderung nicht. Unbeteiligte Tierprofile werden dabei nicht neu gespeichert. Neu ausgewählte oder geänderte Farbvorlagen werden weiterhin geprüft; eine entsprechende Fehlermeldung nennt das Tier. Gespeicherte Formeln werden durch ein Update nicht automatisch ersetzt.
+
+
+## Jungtiere verwalten und Zuchtbuchnummern prüfen
+
+Windows 2.0.17 verwendet pro Wurf einen gemeinsamen Einstieg **Jungtiere verwalten**. Dort Namen, Geschlecht, Geburtsgewicht, Rasse, Farbe, Zuchtbuchnummer, Chip und Zuordnung gemeinsam bearbeiten. Über **Profil / Fotos** in der Tierzeile öffnest du das einzelne Profil. Ungespeicherte Eingaben werden davor nur auf ausdrückliche Bestätigung übernommen. Wurffotos ergänzt du unter **Wurf bearbeiten → Wurffoto → Foto auswählen → Wurf speichern**. Eine reine Wurfstatistik benötigt noch keine Jungtierprofile. Eine laufende Verpaarung wird nur bei ausdrücklich ausgewähltem Trenntermin beendet.
+
+Ab Windows 2.0.17 und Companion 2.0.14 warnt die manuelle Speicherung bei einer neu vergebenen oder geänderten, bereits benutzten Zuchtbuchnummer. Der Hinweis nennt die Meeris; **Nummer prüfen** führt zurück, **Trotzdem speichern** erlaubt die bewusste doppelte Vergabe. Führende Nullen bleiben erhalten. Die Prüfung berücksichtigt Groß-/Kleinschreibung und Leerzeichen am Rand, schließt das eigene Tier aus und umfasst lokal bekannte Tiere aller Bereiche. Sie reserviert keine Nummern zwischen Geräten. Unveränderte ältere Doppelnummern bleiben bei anderen Bearbeitungen, Import und Sync nutzbar.
