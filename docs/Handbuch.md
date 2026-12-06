@@ -265,6 +265,15 @@ Auch Meerschweinchen können bei TASSO registriert werden. Die Registrierung ist
 
 **Keine automatische Registrierung und kein TASSO-Login in MeeriDEX:** Anmeldung und Passwort werden direkt bei TASSO eingegeben. TASSO bietet [TASSO.Connect](https://www.tasso.net/Tierregister/Fuer-Tieraerzte-Vereine-und-mehr/Fuer-Tieraerzte/TASSO-Connect) für angebundene Praxis- und Tierheimsoftware an. Für eine echte MeeriDEX-Anbindung müssten die Zulassung, die Schnittstellendokumentation und der benötigte aktivierte Registrierungsschlüssel mit TASSO geklärt werden. Ein gewöhnliches MeinTASSO-Konto ist hier noch keine aktivierte Schnittstelle.
 
+
+## Laufende und beendete Verpaarungen
+
+Ab Windows 2.0.21 zeigt **Verpaarungen** oben nur laufende Käfiggruppen. **Geplante Verpaarungen** stehen in einem eigenen aufklappbaren Bereich. **Beendete Verpaarungen** sind anfangs eingeklappt und stehen ganz unten. Suche und Filter berücksichtigen weiterhin alle Einträge; bei einer gezielten Suche oder dem Statusfilter „Beendet“ öffnet sich der passende Bereich. **Käfige aufklappen** öffnet kein geschlossenes Archiv.
+
+Eine beendete Verpaarung per Rechtsklick mit **Diese beendete Verpaarung löschen …** entfernen. **Beendete löschen …** wählt alle beendeten Einträge aus, auch bei aktivem Filter. Erst die Bestätigung löscht die dort aufgelisteten Einträge; **Doch behalten** bricht ab und ist auch die Standardaktion für Enter und Escape. MeeriDEX erstellt vorher eine ZIP- und Excel-Sicherung. Ein Fehler bei Sicherung oder Speicherung entfernt keine Einträge.
+
+Tiere, gespeicherte Würfe, Jungtiere und Fotos bleiben erhalten. Historische Käfig- und Trenndaten bleiben beim Wurf verfügbar, auch wenn dieser später bearbeitet wird. Beim nächsten WLAN-Abgleich wird der entfernte Verpaarungseintrag als Löschung übertragen. Zwischenzeitlich veränderte Einträge werden nicht mit einem veralteten Dialog überschrieben oder gelöscht.
+
 ## Visitenkarten, Wurffotos und Auszeichnungen
 
 Im Tierprofil oder per Rechtsklick auf ein Tier **Visitenkarte erstellen** öffnen. Mehrere Meeris anhaken und bei Bedarf mehrere Karten pro Tier wählen. Das PDF enthält A4-Blätter mit Vorder- und Rückseiten für Karten im Format 85 × 55 mm. Im Druckdialog A4, doppelseitigen Druck, die ausgewählte Wendekante und 100 % Größe einstellen. Zuerst auf Normalpapier prüfen; die lange Wendekante wurde auf einem Drucker erfolgreich getestet, die kurze nicht physisch geprüft.
