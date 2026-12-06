@@ -10,10 +10,10 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
 
 <p align="center">
   <a href="https://github.com/Coupe5E/MerriDex/releases/latest/download/MeeriDEX-Setup.exe"><img src="docs/assets/windows-download.svg" alt="MeeriDEX für Windows installieren – Setup" width="280"></a>
-  <a href="https://github.com/Coupe5E/MerriDex/releases/download/companion-v2.0.14/MeeriDex-Companion-2.0.14-test.apk"><img src="docs/assets/android-download.svg" alt="MeeriDex Companion für Android herunterladen – Test-APK" width="280"></a>
+  <a href="https://github.com/Coupe5E/MerriDex/releases/download/companion-v2.0.15/MeeriDex-Companion-2.0.15-test.apk"><img src="docs/assets/android-download.svg" alt="MeeriDex Companion für Android herunterladen – Test-APK" width="280"></a>
 </p>
 
-**Aktuelle Downloads:** Windows **2.0.17** · Android **2.0.14**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
+**Aktuelle Downloads:** Windows **2.0.20** · Android **2.0.15**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
 
 | Am Windows-PC einziehen | Auf Android loslegen |
 | --- | --- |
@@ -34,7 +34,7 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
 
 **Voraussetzungen:** Windows 10/11 mit .NET Framework 4.8 oder passender neuerer 4.x-Laufzeit · Android ab 8.0. **Beide Programme sind kostenlos. Windows benötigt die vorhandene persönliche Aktivierung; Android kommt ohne Aktivierung aus.** Companion ist eine Testversion außerhalb des Play Stores.
 
-[Windows-Installer / Releasehinweise](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.14) · [.NET von Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-offline-installer)
+[Windows-Installer / Releasehinweise](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.15) · [.NET von Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-offline-installer)
 
 **Ausführliche Installationsanleitung:** [Windows Schritt für Schritt](docs/Handbuch.md#desktop-installieren-und-aktualisieren) · [SmartScreen-Hilfe](docs/Handbuch.md#windows-smartscreen-beim-download-oder-start) · [Android Schritt für Schritt & Warnmeldungen](docs/Handbuch.md#android-installieren--schritt-für-schritt) · [Windows 7](docs/Handbuch.md#hinweis-zu-windows-7)
 
@@ -53,13 +53,15 @@ Bei Windows-Versionen bis 1.9.15 den aktuellen Installer einmal manuell herunter
 
 ---
 
-## Neu in Windows 2.0.17 und Companion 2.0.14
+## Neu in Windows 2.0.20 und Companion 2.0.15
 
-**Alles rund um die kleinen Pfötchen:** Windows fasst Erfassen, Zuordnung und den Zugang zu Profilen/Fotos unter **Jungtiere verwalten** zusammen. Die Wurfanlage und Konfliktprüfung wurden verbessert; Eingaben bleiben bei Speicherfehlern offen. Eine Verpaarung wird nur mit ausdrücklich gewähltem Trenntermin beendet.
+**Ein eigenes Fellkleid für dein Pixel-Meeri:** Unter **Pixel Meeri anpassen** Glatthaar oder Rosette mit freien Fellfarben, Augenvarianten und Zeichnungen gestalten. Farbtabelle und Genangaben bleiben davon unabhängig.
 
-**Zuchtbuchnummer schon vergeben?** Windows und Android nennen beim Neuvergeben oder Ändern die betroffenen Meeris. **Nummer prüfen** oder bewusst **Trotzdem speichern** – auch beim gemeinsamen Erfassen der Jungtiere. Bestehende unveränderte Angaben bleiben nutzbar.
+**Kleine Karten für große Meeris:** Visitenkarten im verspielten Pixellook mit Fotoauswahl, Pixel-Meeri als Standard, Zoom und Wurftabelle auf der passenden Rückseite. Bis zu zehn Karten auf A4 zusammenstellen.
 
-[Windows-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/v2.0.17) · [Android-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.14) · [Handbuch](docs/Handbuch.md)
+**Verkaufspreis schnell ändern:** Direkt in Finanzen bearbeiten; der Abgabebereich verwendet denselben Preis. Companion 2.0.15 ergänzt die Sync-Kompatibilität für die neue Pixelbild-Konfiguration. Die Werkstatt und ihre individuelle Darstellung gibt es zunächst unter Windows.
+
+[Windows-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/v2.0.20) · [Android-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.15) · [Handbuch](docs/Handbuch.md)
 
 ## Ein Blick in dein Meeri-Nest
 
@@ -75,7 +77,7 @@ Bei Windows-Versionen bis 1.9.15 den aktuellen Installer einmal manuell herunter
 | **Meine Meeris & Profile** | Tiere anlegen, suchen, sortieren und bearbeiten: Name, Geschlecht, Geburtstag, Rasse, Farbe, Herkunft, Eltern, Notizen und Kastrationsangaben. Profile bieten Tabs für Nachkommen, Notizen und Auszeichnungen. Mehrere Fotos pro Tier und optionale RFID-Chipnummern gehören dazu. |
 | **Familie & Stammbäume** | Mutter, Vater und Geschwister verknüpfen, Familienbäume über drei bis sechs Generationen erkunden und Profile direkt öffnen. |
 | **A4-Stammbaum & PDF** | Stammbäume mit Tierfoto, Vorfahrenbildern und Zuchtlogo als A4-PDF speichern oder drucken. Sichtbare Angaben anpassen und größere Familien auf Folgeseiten ausgeben. |
-| **Finanzen** | Einkaufswerte, Abgabepreise und frei benennbare Einnahmen sowie Ausgaben erfassen, eigene Buchungen bearbeiten oder löschen und den Saldo im rot-grünen Verlauf verfolgen. Finanzdaten lassen sich mit Companion abgleichen. |
+| **Finanzen** | Einkaufswerte, Abgabepreise und frei benennbare Einnahmen sowie Ausgaben erfassen, eigene Buchungen bearbeiten oder löschen und den Saldo im rot-grünen Verlauf verfolgen. Verkaufspreise auch direkt in Finanzen bearbeiten; der Abgabebereich bleibt synchron. Finanzdaten lassen sich mit Companion abgleichen. |
 | **Gewicht & Erinnerungen** | Messungen mit Datum erfassen und als Verlauf ansehen. Eigene Aufgaben mit Termin, Wiederholung und Notizen anlegen, abhaken oder verschieben. |
 | **Verpaarungen & Würfe** | Käfige und Tiergruppen planen, Start- und Enddaten festhalten und Würfe mit Eltern, Jungtieren und M/W/T-Quote verwalten. |
 | **Farben & WurfOrakel** | Rassen, Farbvorlagen und bekannte Trägergene erfassen, Zucht-Favoriten speichern und mögliche Genpaare des Nachwuchses ansehen. Genstatus, Quellen und Stammbaum-Hinweise helfen beim Einordnen. |
@@ -84,7 +86,8 @@ Bei Windows-Versionen bis 1.9.15 den aktuellen Installer einmal manuell herunter
 | **Züchterprofil** | Zuchtname, Ort, Kontakte und ein eigenes Logo hinterlegen; Vorgaben für neue Tiere übernehmen. |
 | **Adressbuch & Vorschläge** | Züchterkontakte und zugehörige Käufe und Verkäufe ansehen, Kontakte bei der Abgabe auswählen und mit Companion abgleichen. Gespeicherte Zuchtnamen, Orte und Kostenbezeichnungen beim Tippen wiederverwenden. |
 | **Sicherungen & Import** | Unter **Optionen → Import & Export**: ZIP-Sicherungen, Excel-Import/-Export und MeeriPro-Übernahme aus `.backup`, `.back3up`, direkten MeeriPro-Datenbanken oder ZIP. Vor Programmupdates erstellt MeeriDEX automatisch eine ZIP- und eine Excel-Sicherung. |
-| **Pixel-Meeris & kleine Extras** | Passende Rassen- und Farbbilder, bis zu vier eigene Meeris mit Namen im Kopfbereich, pixelige „So geht’s“-Sprechblasen und eine abschaltbare Kötelparty. |
+| **Visitenkarten** | Karten mit Name, Geburtsdatum, Rasse/Farbe, Geschlecht und Chipnummer; Fotoauswahl oder Pixel-Meeri, vergrößerbare Vorschau und passende Rückseiten für Wurfnotizen auf A4. |
+| **Pixel-Meeris & kleine Extras** | Eigene Pixel-Meeris mit freien Farben in der Windows-Werkstatt für Glatthaar und Rosette gestalten. Passende Rassen- und Farbbilder, bis zu vier eigene Meeris mit Namen im Kopfbereich, pixelige „So geht’s“-Sprechblasen und eine abschaltbare Kötelparty. |
 
 **Eigene Tiere gehören unter „Meine Meeris“.** „Tiere für den Stammbaum“ ist für Vorfahren und andere Tiere außerhalb deines aktuellen Bestands gedacht. [Mehr zur Familie und zum Stammbaum](docs/Handbuch.md#eigene-tiere-und-stammbaum-richtig-anlegen)
 
@@ -174,4 +177,4 @@ MeeriDEX und Companion sind **Closed Source**. Dieses öffentliche Repository is
 
 Die ältere Schreibweise in der GitHub-Adresse bleibt wegen der Update-Kompatibilität erhalten.
 
-*Stand: 02.12.2026 · Windows 2.0.17 · Companion 2.0.14 · [Alle Releases](https://github.com/Coupe5E/MerriDex/releases)*
+*Stand: 06.12.2026 · Windows 2.0.20 · Companion 2.0.15 · [Alle Releases](https://github.com/Coupe5E/MerriDex/releases)*
