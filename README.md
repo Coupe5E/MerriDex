@@ -13,7 +13,7 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
   <a href="https://github.com/Coupe5E/MerriDex/releases/download/companion-v2.0.15/MeeriDex-Companion-2.0.15-test.apk"><img src="docs/assets/android-download.svg" alt="MeeriDex Companion für Android herunterladen – Test-APK" width="280"></a>
 </p>
 
-**Aktuelle Downloads:** Windows **2.0.20** · Android **2.0.15**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
+**Aktuelle Downloads:** Windows **2.0.21** · Android **2.0.15**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
 
 | Am Windows-PC einziehen | Auf Android loslegen |
 | --- | --- |
@@ -53,15 +53,13 @@ Bei Windows-Versionen bis 1.9.15 den aktuellen Installer einmal manuell herunter
 
 ---
 
-## Neu in Windows 2.0.20 und Companion 2.0.15
+## Neu in Windows 2.0.21
 
-**Ein eigenes Fellkleid für dein Pixel-Meeri:** Unter **Pixel Meeri anpassen** Glatthaar oder Rosette mit freien Fellfarben, Augenvarianten und Zeichnungen gestalten. Farbtabelle und Genangaben bleiben davon unabhängig.
+**Mehr Platz für die laufenden Verpaarungen:** Aktuelle Käfiggruppen stehen oben. Geplante Verpaarungen sind separat aufklappbar; die beendeten Verpaarungen findest du im eingeklappten Archiv ganz unten. Suche und Filter berücksichtigen weiterhin alle Bereiche.
 
-**Kleine Karten für große Meeris:** Visitenkarten im verspielten Pixellook mit Fotoauswahl, Pixel-Meeri als Standard, Zoom und Wurftabelle auf der passenden Rückseite. Bis zu zehn Karten auf A4 zusammenstellen.
+**Sicher aufräumen:** Beendete Verpaarungen einzeln per Rechtsklick oder gesammelt löschen – mit ausdrücklicher Bestätigung und ZIP-/Excel-Sicherung. Tiere, Würfe, Jungtiere und Fotos bleiben erhalten; historische Käfig- und Trenndaten bleiben auch beim späteren Bearbeiten eines Wurfs bestehen.
 
-**Verkaufspreis schnell ändern:** Direkt in Finanzen bearbeiten; der Abgabebereich verwendet denselben Preis. Companion 2.0.15 ergänzt die Sync-Kompatibilität für die neue Pixelbild-Konfiguration. Die Werkstatt und ihre individuelle Darstellung gibt es zunächst unter Windows.
-
-[Windows-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/v2.0.20) · [Android-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.15) · [Handbuch](docs/Handbuch.md)
+[Windows-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/v2.0.21) · [Android-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.15) · [Handbuch](docs/Handbuch.md)
 
 ## Ein Blick in dein Meeri-Nest
 
@@ -79,7 +77,7 @@ Bei Windows-Versionen bis 1.9.15 den aktuellen Installer einmal manuell herunter
 | **A4-Stammbaum & PDF** | Stammbäume mit Tierfoto, Vorfahrenbildern und Zuchtlogo als A4-PDF speichern oder drucken. Sichtbare Angaben anpassen und größere Familien auf Folgeseiten ausgeben. |
 | **Finanzen** | Einkaufswerte, Abgabepreise und frei benennbare Einnahmen sowie Ausgaben erfassen, eigene Buchungen bearbeiten oder löschen und den Saldo im rot-grünen Verlauf verfolgen. Verkaufspreise auch direkt in Finanzen bearbeiten; der Abgabebereich bleibt synchron. Finanzdaten lassen sich mit Companion abgleichen. |
 | **Gewicht & Erinnerungen** | Messungen mit Datum erfassen und als Verlauf ansehen. Eigene Aufgaben mit Termin, Wiederholung und Notizen anlegen, abhaken oder verschieben. |
-| **Verpaarungen & Würfe** | Käfige und Tiergruppen planen, Start- und Enddaten festhalten und Würfe mit Eltern, Jungtieren und M/W/T-Quote verwalten. |
+| **Verpaarungen & Würfe** | Laufende Käfiggruppen oben ansehen, geplante und beendete Verpaarungen aufklappen und beendete Einträge gesichert löschen. Start- und Enddaten sowie Würfe mit Eltern, Jungtieren und M/W/T-Quote verwalten. |
 | **Farben & WurfOrakel** | Rassen, Farbvorlagen und bekannte Trägergene erfassen, Zucht-Favoriten speichern und mögliche Genpaare des Nachwuchses ansehen. Genstatus, Quellen und Stammbaum-Hinweise helfen beim Einordnen. |
 | **Krankenstation** | Befunde, Verdachtsfälle, Behandlungen und Krankheitsverläufe dokumentieren sowie Familienbeziehungen nachsehen. |
 | **Abgabe & MeeriHimmel** | Ausgezogene Tiere mit Datum, Kontaktangaben und optionalem Verkaufspreis verwalten. Bearbeitbare Abgabemappen mit Geburtsurkunde, Schutzvertragsvorlage und Futterliste als PDF erstellen. Verstorbene Meeris behalten ihr Profil, ihre Fotos und ihren Platz im Stammbaum. |
@@ -177,4 +175,4 @@ MeeriDEX und Companion sind **Closed Source**. Dieses öffentliche Repository is
 
 Die ältere Schreibweise in der GitHub-Adresse bleibt wegen der Update-Kompatibilität erhalten.
 
-*Stand: 06.12.2026 · Windows 2.0.20 · Companion 2.0.15 · [Alle Releases](https://github.com/Coupe5E/MerriDex/releases)*
+*Stand: 06.12.2026 · Windows 2.0.21 · Companion 2.0.15 · [Alle Releases](https://github.com/Coupe5E/MerriDex/releases)*
