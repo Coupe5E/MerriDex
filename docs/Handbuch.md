@@ -1,6 +1,6 @@
 # MeeriDEX · Handbuch und Hilfe
 
-[Zurück zur Startseite](../README.md) · [Windows herunterladen](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android herunterladen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.14)
+[Zurück zur Startseite](../README.md) · [Windows herunterladen](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android herunterladen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.15)
 
 Hier findest du die ausführlichen Installationsschritte und Hilfen. Die kurze Vorstellung und alle Downloads stehen auf der Startseite.
 
@@ -108,7 +108,7 @@ Ab 1.7.4 öffnet eine fehlgeschlagene Online-Aktivierung einen Diagnose-Dialog m
 
 ### Android installieren – Schritt für Schritt
 
-1. Diese GitHub-Seite **auf dem Android-Handy** öffnen und zum [Companion-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.14) wechseln.
+1. Diese GitHub-Seite **auf dem Android-Handy** öffnen und zum [Companion-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.15) wechseln.
 2. **Assets** aufklappen und die Datei **`MeeriDex-Companion-0.8.5-test.apk`** laden. Nicht die `.sha256`-Datei und nicht „Source code“ wählen.
 3. Die heruntergeladene APK über die Downloadmeldung oder die Dateien-App im Ordner **Downloads** öffnen.
 4. Meldet Android, dass diese Quelle keine Apps installieren darf, über die angezeigten **Einstellungen** die Installation für genau den verwendeten Browser oder die Dateien-App erlauben. Die Einstellung heißt je nach Gerät **Unbekannte Apps installieren** oder **Aus dieser Quelle zulassen**; häufig unter **Einstellungen → Apps → Spezieller App-Zugriff**. Nur für eine bewusst gewählte vertrauenswürdige Quelle freigeben. Hersteller und Android-Version können andere Bezeichnungen verwenden.
@@ -268,6 +268,15 @@ Auch Meerschweinchen können bei TASSO registriert werden. Die Registrierung ist
 ## Visitenkarten, Wurffotos und Auszeichnungen
 
 Im Tierprofil oder per Rechtsklick auf ein Tier **Visitenkarte erstellen** öffnen. Mehrere Meeris anhaken und bei Bedarf mehrere Karten pro Tier wählen. Das PDF enthält A4-Blätter mit Vorder- und Rückseiten für Karten im Format 85 × 55 mm. Im Druckdialog A4, doppelseitigen Druck, die ausgewählte Wendekante und 100 % Größe einstellen. Zuerst auf Normalpapier prüfen; die lange Wendekante wurde auf einem Drucker erfolgreich getestet, die kurze nicht physisch geprüft.
+
+
+Ab Windows 2.0.20 bietet das Kartenfenster Zoom mit +/−, 100 %, „Ganzes Blatt“ und Strg + Mausrad. Die Vorschau verändert die Druckgröße nicht. Je Tier kannst du ein Profilfoto oder eine Bilddatei auswählen; ohne ausdrückliche Fotoauswahl erscheint das Pixel-Meeri. Fotos bleiben vollständig und im ursprünglichen Seitenverhältnis. Die Auswahl gilt für das aktuelle Kartendokument und verändert das Tierprofil nicht. Auf der Rückseite stehen Tiername, drei Wurfzeilen und Notizlinien.
+
+### Pixel-Meeri selbst gestalten
+
+Im geöffneten oder bearbeiteten Tierprofil **Pixel Meeri anpassen** wählen. Die separate Windows-Werkstatt bietet Glatthaar und Rosette, frei wählbare Fellfarben mit Farbreglern, Augenvarianten und optionale Zeichnungen. Sie ändert ausschließlich das Pixelbild: Rasse, Farbtabelle, Farbcode und Genangaben bleiben unabhängig. Die bisherige automatische Bildwahl lässt sich wieder einschalten. Die Tierdaten erst wie gewohnt speichern, nachdem die Gestaltung übernommen wurde.
+
+Vor dem WLAN-Abgleich Windows 2.0.20 und Companion 2.0.15 verwenden. Die App erhält die neue Bildkonfiguration beim Bearbeiten; ihre Darstellung und die Werkstatt gibt es zunächst nur unter Windows. Android zeigt weiterhin seine automatisch zugeordneten Pixel-Meeris.
 
 Ein Wurffoto kann am PC und im Companion beim Wurf ausgewählt werden. Tierprofile am PC enthalten Tabs für Allgemein, Nachkommen, Notizen und Preise & Auszeichnungen. Veranstaltungen und Fotos werden mit der App synchronisiert. Unter „Preise & Auszeichnungen verwalten“ kann Companion ab 2.0.9 ebenfalls Einträge anlegen, bearbeiten und nach Bestätigung löschen. Windows 2.0.13 und Companion 2.0.9 bieten dieselben Vorschläge für Hauptklasse, Rassestandard, Sonderpreise, Unterklassen und Platz 1–3. Eigene Angaben und Einträge ohne Platzierung bleiben möglich. Fotos lassen sich auswählen oder mit der Handykamera aufnehmen. ZIP und Excel enthalten die zugeordneten Bilder. Alte PC- oder App-Versionen müssen für diese Daten zuerst aktualisiert werden.
 
