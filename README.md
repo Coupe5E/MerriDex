@@ -10,10 +10,10 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
 
 <p align="center">
   <a href="https://github.com/Coupe5E/MerriDex/releases/latest/download/MeeriDEX-Setup.exe"><img src="docs/assets/windows-download.svg" alt="MeeriDEX für Windows installieren – Setup" width="280"></a>
-  <a href="https://github.com/Coupe5E/MerriDex/releases/download/companion-v2.0.15/MeeriDex-Companion-2.0.15-test.apk"><img src="docs/assets/android-download.svg" alt="MeeriDex Companion für Android herunterladen – Test-APK" width="280"></a>
+  <a href="https://github.com/Coupe5E/MerriDex/releases/download/companion-v2.0.16/MeeriDex-Companion-2.0.16-test.apk"><img src="docs/assets/android-download.svg" alt="MeeriDex Companion für Android herunterladen – Test-APK" width="280"></a>
 </p>
 
-**Aktuelle Downloads:** Windows **2.0.21** · Android **2.0.15**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
+**Aktuelle Downloads:** Windows **2.0.22** · Android **2.0.16**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
 
 | Am Windows-PC einziehen | Auf Android loslegen |
 | --- | --- |
@@ -34,7 +34,7 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
 
 **Voraussetzungen:** Windows 10/11 mit .NET Framework 4.8 oder passender neuerer 4.x-Laufzeit · Android ab 8.0. **Beide Programme sind kostenlos. Windows benötigt die vorhandene persönliche Aktivierung; Android kommt ohne Aktivierung aus.** Companion ist eine Testversion außerhalb des Play Stores.
 
-[Windows-Installer / Releasehinweise](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.15) · [.NET von Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-offline-installer)
+[Windows-Installer / Releasehinweise](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.16) · [.NET von Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-offline-installer)
 
 **Ausführliche Installationsanleitung:** [Windows Schritt für Schritt](docs/Handbuch.md#desktop-installieren-und-aktualisieren) · [SmartScreen-Hilfe](docs/Handbuch.md#windows-smartscreen-beim-download-oder-start) · [Android Schritt für Schritt & Warnmeldungen](docs/Handbuch.md#android-installieren--schritt-für-schritt) · [Windows 7](docs/Handbuch.md#hinweis-zu-windows-7)
 
@@ -53,13 +53,13 @@ Bei Windows-Versionen bis 1.9.15 den aktuellen Installer einmal manuell herunter
 
 ---
 
-## Neu in Windows 2.0.21
+## Neu in Windows 2.0.22 und Companion 2.0.16
 
-**Mehr Platz für die laufenden Verpaarungen:** Aktuelle Käfiggruppen stehen oben. Geplante Verpaarungen sind separat aufklappbar; die beendeten Verpaarungen findest du im eingeklappten Archiv ganz unten. Suche und Filter berücksichtigen weiterhin alle Bereiche.
+**Gut lesbar im Gurkennest:** Monogram bringt eine neue Pixelschrift. Eingabefelder bleiben in normaler Leseschrift. Schriftgröße **Klein**, **Normal** oder **Groß** wählen und auf Wunsch den **Lesemodus** einschalten – mit direkter Vorschau vor dem Speichern.
 
-**Sicher aufräumen:** Beendete Verpaarungen einzeln per Rechtsklick oder gesammelt löschen – mit ausdrücklicher Bestätigung und ZIP-/Excel-Sicherung. Tiere, Würfe, Jungtiere und Fotos bleiben erhalten; historische Käfig- und Trenndaten bleiben auch beim späteren Bearbeiten eines Wurfs bestehen.
+Am PC unter **Optionen → Schrift & Lesbarkeit**, in der App unter **Menü → Einstellungen & Hilfe → Schrift & Lesbarkeit**. Die Auswahl gilt jeweils auf diesem Gerät. Überschriften und Knöpfe bleiben pixelig; gedruckte Stammbäume und Karten behalten ihre Gestaltung.
 
-[Windows-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/v2.0.21) · [Android-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.15) · [Handbuch](docs/Handbuch.md)
+[Windows-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/v2.0.22) · [Android-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.16) · [Handbuch](docs/Handbuch.md)
 
 ## Ein Blick in dein Meeri-Nest
 
@@ -175,4 +175,4 @@ MeeriDEX und Companion sind **Closed Source**. Dieses öffentliche Repository is
 
 Die ältere Schreibweise in der GitHub-Adresse bleibt wegen der Update-Kompatibilität erhalten.
 
-*Stand: 06.12.2026 · Windows 2.0.21 · Companion 2.0.15 · [Alle Releases](https://github.com/Coupe5E/MerriDex/releases)*
+*Stand: 07.12.2026 · Windows 2.0.22 · Companion 2.0.16 · [Alle Releases](https://github.com/Coupe5E/MerriDex/releases)*
