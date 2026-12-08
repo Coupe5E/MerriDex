@@ -10,10 +10,10 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
 
 <p align="center">
   <a href="https://github.com/Coupe5E/MerriDex/releases/latest/download/MeeriDEX-Setup.exe"><img src="docs/assets/windows-download.svg" alt="MeeriDEX für Windows installieren – Setup" width="280"></a>
-  <a href="https://github.com/Coupe5E/MerriDex/releases/download/companion-v2.0.16/MeeriDex-Companion-2.0.16-test.apk"><img src="docs/assets/android-download.svg" alt="MeeriDex Companion für Android herunterladen – Test-APK" width="280"></a>
+  <a href="https://github.com/Coupe5E/MerriDex/releases/download/companion-v2.0.17/MeeriDex-Companion-2.0.17-test.apk"><img src="docs/assets/android-download.svg" alt="MeeriDex Companion für Android herunterladen – Test-APK" width="280"></a>
 </p>
 
-**Aktuelle Downloads:** Windows **2.0.22** · Android **2.0.16**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
+**Aktuelle Downloads:** Windows **2.0.23** · Android **2.0.17**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
 
 | Am Windows-PC einziehen | Auf Android loslegen |
 | --- | --- |
@@ -34,7 +34,7 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
 
 **Voraussetzungen:** Windows 10/11 mit .NET Framework 4.8 oder passender neuerer 4.x-Laufzeit · Android ab 8.0. **Beide Programme sind kostenlos. Windows benötigt die vorhandene persönliche Aktivierung; Android kommt ohne Aktivierung aus.** Companion ist eine Testversion außerhalb des Play Stores.
 
-[Windows-Installer / Releasehinweise](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.16) · [.NET von Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-offline-installer)
+[Windows-Installer / Releasehinweise](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.17) · [.NET von Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-offline-installer)
 
 **Ausführliche Installationsanleitung:** [Windows Schritt für Schritt](docs/Handbuch.md#desktop-installieren-und-aktualisieren) · [SmartScreen-Hilfe](docs/Handbuch.md#windows-smartscreen-beim-download-oder-start) · [Android Schritt für Schritt & Warnmeldungen](docs/Handbuch.md#android-installieren--schritt-für-schritt) · [Windows 7](docs/Handbuch.md#hinweis-zu-windows-7)
 
@@ -43,7 +43,7 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
 
 Am PC **Updates prüfen** verwenden. Reguläre Windows-Updates ersetzen die Programm-EXE. Wenn eine Reparatur nötig ist, zeigt MeeriDEX den Grund an und öffnet das Setup nach Klick auf **Installer starten**. Nach einem unterbrochenen Update kannst du den Download fortsetzen. Für ein manuelles Windows-Update MeeriDEX schließen und den aktuellen Installer ausführen. Eine eindeutig gefundene portable Kartei wird ab 1.9.35 automatisch gesichert übernommen. Bei mehreren unterschiedlichen Karteien folgt eine Auswahl. Die Android-APK **über die vorhandene App installieren** und dabei die App-Daten behalten.
 
-Bei Windows-Versionen bis 1.9.15 den aktuellen Installer einmal manuell herunterladen: Die damalige Downloadgrenze verhindert den automatischen Bezug großer Programmdateien. Sehr alte Companion-Versionen benötigen ebenfalls einmalig den direkten APK-Download.
+Bei Windows-Versionen bis 1.9.15 den aktuellen Installer einmal manuell herunterladen: Die damalige Downloadgrenze verhindert den automatischen Bezug großer Programmdateien. Companion bis einschließlich 2.0.16 benötigt für 2.0.17 einmalig den direkten APK-Download (bisherige 256-MiB-Grenze).
 
 `.sha256`-Dateien dienen zur Prüfsummenkontrolle. GitHubs „Source code“-Archive sind keine Installationspakete.
 
@@ -53,13 +53,15 @@ Bei Windows-Versionen bis 1.9.15 den aktuellen Installer einmal manuell herunter
 
 ---
 
-## Neu in Windows 2.0.22 und Companion 2.0.16
+## Neu in Windows 2.0.23 und Companion 2.0.17
 
-**Gut lesbar im Gurkennest:** Monogram bringt eine neue Pixelschrift. Eingabefelder bleiben in normaler Leseschrift. Schriftgröße **Klein**, **Normal** oder **Groß** wählen und auf Wunsch den **Lesemodus** einschalten – mit direkter Vorschau vor dem Speichern.
+**Neue Fellnasen und passende Fotoausschnitte:** 136 neue Glatthaar- und Rosetten-Motive ergänzen die Schwarz-/Blau-Kombinationen. Rasse und Farbe wählen – das passende Pixel-Meeri erscheint automatisch. Drei ältere Sepia-Bezeichnungen erhalten ebenfalls ihr passendes vorhandenes Bild.
 
-Am PC unter **Optionen → Schrift & Lesbarkeit**, in der App unter **Menü → Einstellungen & Hilfe → Schrift & Lesbarkeit**. Die Auswahl gilt jeweils auf diesem Gerät. Überschriften und Knöpfe bleiben pixelig; gedruckte Stammbäume und Karten behalten ihre Gestaltung.
+Der neue **Fotoeditor für Tierfotos** hilft beim Zuschneiden, Zoomen, Drehen und Spiegeln. Vorhandene Profilfotos lassen sich über **Anpassen** bearbeiten. Am PC führt ein Rechtsklick unter **Meine Meeris → Stammbaum anzeigen** direkt zur Familie des angeklickten Tiers; **Bearbeiten** und **Pixel Meeri anpassen** sind dort ebenfalls erreichbar.
 
-[Windows-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/v2.0.22) · [Android-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.16) · [Handbuch](docs/Handbuch.md)
+**Android-Update einmal direkt herunterladen:** Companion bis einschließlich **2.0.16** hat eine Downloadgrenze von 256 MiB und erkennt diese größere APK im App-Updater nicht. Deshalb **2.0.17 über den Android-Download oben laden und als Update über die vorhandene App installieren**. Ab 2.0.17 gilt eine Downloadgrenze von 1 GiB für kommende APK-Updates. Tierdaten bleiben bei der Aktualisierung der vorhandenen App erhalten. Windows verwendet weiterhin das reguläre EXE-Update.
+
+[Windows-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/v2.0.23) · [Android-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.17) · [Handbuch](docs/Handbuch.md)
 
 ## Ein Blick in dein Meeri-Nest
 
@@ -114,7 +116,7 @@ Unter **Optionen → Kötelparty** ein-/ausschalten und Platz für **1–200 Kö
 | Unterwegs | Das kannst du machen |
 | --- | --- |
 | **Tierliste & Profile** | Meeris mit Pixelbild, Name und Geschlecht finden; suchen, filtern und Favoriten markieren. Neue Tiere mit Stammdaten, RFID, Eltern, Rasse, Farbe und Codes anlegen. |
-| **Kamera & Fotos** | Mit der Handykamera direkt zum Profil fotografieren oder bestehende Bilder auswählen. Mehrere Fotos pro Tier verwalten. |
+| **Kamera & Fotos** | Mit der Handykamera direkt zum Profil fotografieren oder bestehende Bilder auswählen. Mehrere Fotos pro Tier verwalten; Ausschnitt, Zoom, Drehen und Spiegeln im Fotoeditor anpassen. |
 | **Preise & Auszeichnungen** | Veranstaltungen mit Ort, Datum und Fotos festhalten; Hauptklasse, Rassestandard, Sonderpreise, Unterklasse und Platzierung auswählen oder eigene Angaben eintragen. Einträge bearbeiten und nach Bestätigung löschen. |
 | **Schnell wiegen** | Direkt aus der Liste oder im Profil eine Messung eintragen und den kleinen Gewichtsverlauf ansehen. |
 | **Familie, Würfe & Erinnerungen** | Eltern und Großeltern im mobilen Stammbaum öffnen, Familienprofile ansehen, Würfe erfassen und Merkzettel pflegen. |
@@ -132,7 +134,7 @@ Die APK wird direkt von GitHub installiert. Je nach Android-Gerät muss die verw
 
 [Alle Installationsschritte und Warnmeldungen erklärt](docs/Handbuch.md#android-installieren--schritt-für-schritt)
 
-Für Updates die neue APK über die vorhandene App installieren. **Nicht vorher deinstallieren oder App-Daten löschen.** Sehr alte Companion-Versionen können große APKs nicht über den Updater laden; dann die aktuelle APK einmalig direkt von GitHub installieren.
+Für Updates die neue APK über die vorhandene App installieren. **Nicht vorher deinstallieren oder App-Daten löschen.** Companion bis einschließlich 2.0.16 kann diese über 256 MiB große APK nicht über den Updater laden oder erkennen. Die aktuelle APK deshalb einmalig direkt von GitHub laden und über die vorhandene App installieren.
 
 </details>
 
@@ -175,4 +177,4 @@ MeeriDEX und Companion sind **Closed Source**. Dieses öffentliche Repository is
 
 Die ältere Schreibweise in der GitHub-Adresse bleibt wegen der Update-Kompatibilität erhalten.
 
-*Stand: 07.12.2026 · Windows 2.0.22 · Companion 2.0.16 · [Alle Releases](https://github.com/Coupe5E/MerriDex/releases)*
+*Stand: 08.12.2026 · Windows 2.0.23 · Companion 2.0.17 · [Alle Releases](https://github.com/Coupe5E/MerriDex/releases)*
