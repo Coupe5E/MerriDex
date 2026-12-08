@@ -13,7 +13,7 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
   <a href="https://github.com/Coupe5E/MerriDex/releases/download/companion-v2.0.17/MeeriDex-Companion-2.0.17-test.apk"><img src="docs/assets/android-download.svg" alt="MeeriDex Companion für Android herunterladen – Test-APK" width="280"></a>
 </p>
 
-**Aktuelle Downloads:** Windows **2.0.23** · Android **2.0.17**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
+**Aktuelle Downloads:** Windows **2.0.24** · Android **2.0.17**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
 
 | Am Windows-PC einziehen | Auf Android loslegen |
 | --- | --- |
@@ -53,7 +53,9 @@ Bei Windows-Versionen bis 1.9.15 den aktuellen Installer einmal manuell herunter
 
 ---
 
-## Neu in Windows 2.0.23 und Companion 2.0.17
+## Neu in Windows 2.0.24 und Companion 2.0.17
+
+**Mini-Update 2.0.24:** Beim ersten Windows-Start erscheint einmalig ein Hinweis zum manuellen Android-Download mit GitHub-Knopf. Nach dem Schließen bleibt er ausgeblendet. Companion bleibt bei 2.0.17.
 
 **Neue Fellnasen und passende Fotoausschnitte:** 136 neue Glatthaar- und Rosetten-Motive ergänzen die Schwarz-/Blau-Kombinationen. Rasse und Farbe wählen – das passende Pixel-Meeri erscheint automatisch. Drei ältere Sepia-Bezeichnungen erhalten ebenfalls ihr passendes vorhandenes Bild.
 
@@ -61,7 +63,7 @@ Der neue **Fotoeditor für Tierfotos** hilft beim Zuschneiden, Zoomen, Drehen un
 
 **Android-Update einmal direkt herunterladen:** Companion bis einschließlich **2.0.16** hat eine Downloadgrenze von 256 MiB und erkennt diese größere APK im App-Updater nicht. Deshalb **2.0.17 über den Android-Download oben laden und als Update über die vorhandene App installieren**. Ab 2.0.17 gilt eine Downloadgrenze von 1 GiB für kommende APK-Updates. Tierdaten bleiben bei der Aktualisierung der vorhandenen App erhalten. Windows verwendet weiterhin das reguläre EXE-Update.
 
-[Windows-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/v2.0.23) · [Android-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.17) · [Handbuch](docs/Handbuch.md)
+[Windows-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/v2.0.24) · [Android-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.17) · [Handbuch](docs/Handbuch.md)
 
 ## Ein Blick in dein Meeri-Nest
 
@@ -177,4 +179,4 @@ MeeriDEX und Companion sind **Closed Source**. Dieses öffentliche Repository is
 
 Die ältere Schreibweise in der GitHub-Adresse bleibt wegen der Update-Kompatibilität erhalten.
 
-*Stand: 08.12.2026 · Windows 2.0.23 · Companion 2.0.17 · [Alle Releases](https://github.com/Coupe5E/MerriDex/releases)*
+*Stand: 08.12.2026 · Windows 2.0.24 · Companion 2.0.17 · [Alle Releases](https://github.com/Coupe5E/MerriDex/releases)*
