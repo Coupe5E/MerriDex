@@ -1,6 +1,6 @@
 # MeeriDEX · Handbuch und Hilfe
 
-[Zurück zur Startseite](../README.md) · [Windows herunterladen](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android herunterladen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.16)
+[Zurück zur Startseite](../README.md) · [Windows herunterladen](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android herunterladen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.17)
 
 Hier findest du die ausführlichen Installationsschritte und Hilfen. Die kurze Vorstellung und alle Downloads stehen auf der Startseite.
 
@@ -108,13 +108,15 @@ Ab 1.7.4 öffnet eine fehlgeschlagene Online-Aktivierung einen Diagnose-Dialog m
 
 ### Android installieren – Schritt für Schritt
 
-1. Diese GitHub-Seite **auf dem Android-Handy** öffnen und zum [Companion-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.16) wechseln.
-2. **Assets** aufklappen und die Datei **`MeeriDex-Companion-0.8.5-test.apk`** laden. Nicht die `.sha256`-Datei und nicht „Source code“ wählen.
+1. Diese GitHub-Seite **auf dem Android-Handy** öffnen und zum [Companion-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.17) wechseln.
+2. **Assets** aufklappen und die Datei **`MeeriDex-Companion-2.0.17-test.apk`** laden. Nicht die `.sha256`-Datei und nicht „Source code“ wählen.
 3. Die heruntergeladene APK über die Downloadmeldung oder die Dateien-App im Ordner **Downloads** öffnen.
 4. Meldet Android, dass diese Quelle keine Apps installieren darf, über die angezeigten **Einstellungen** die Installation für genau den verwendeten Browser oder die Dateien-App erlauben. Die Einstellung heißt je nach Gerät **Unbekannte Apps installieren** oder **Aus dieser Quelle zulassen**; häufig unter **Einstellungen → Apps → Spezieller App-Zugriff**. Nur für eine bewusst gewählte vertrauenswürdige Quelle freigeben. Hersteller und Android-Version können andere Bezeichnungen verwenden.
 5. Zur APK zurückkehren und **Installieren** wählen. Eine angebotene Sicherheitsprüfung abwarten. Beachte bei weiteren Meldungen den folgenden Abschnitt.
 6. **MeeriDex Companion** öffnen. Für den QR-Scanner die Kameraberechtigung erteilen, wenn du ihn verwenden möchtest. Für den späteren Abgleich am PC das Sync-Fenster öffnen.
 7. Die Installationsfreigabe für Browser/Dateien-App nach der Installation wieder entfernen, wenn sie nicht mehr benötigt wird.
+
+**Umstieg auf Companion 2.0.17:** Versionen bis einschließlich 2.0.16 begrenzen APK-Downloads auf 256 MiB und erkennen die neue, größere APK nicht in der App-Updateprüfung. Einmalig die aktuelle APK direkt über den Android-Download laden und über die bestehende App installieren. Die Paketkennung und Signatur bleiben gleich. Ab 2.0.17 sind Downloads bis 1 GiB möglich.
 
 **Spätere Updates:** Im App-Menü die Updateprüfung verwenden oder die neuere offizielle APK über die bestehende App installieren. Für die Installation eines aus Companion geladenen Updates kann Android die Quellenfreigabe für **MeeriDex Companion** selbst anfordern. Sie ersetzt nicht die Installationsbestätigung. **Die vorhandene App nicht vorher deinstallieren:** Deinstallation und „App-Daten löschen“ entfernen lokale Tiere, Fotos und interne Sicherungen. Vor einem Update möglichst erfolgreich mit dem PC synchronisieren und dort zusätzlich sichern.
 
@@ -399,7 +401,7 @@ Vorhandene Tiercodes werden nicht überschrieben. Zum Übernehmen im Tierformula
 Ein Widerspruch fordert zum Prüfen der Codes und Elternzuordnung auf; er beweist keine falsche Abstammung. Die Hinweise ändern weder Gene noch Quellen automatisch und berechnen keine Wahrscheinlichkeit. K/Wd bleiben außerhalb des WurfOrakels. „Übernehmen“ übernimmt Quellennotizen ins Formular; erst „Tier speichern“ speichert das Profil. Die Hilfe verwirft auf Android keine bereits eingegebenen Quellennotizen.
 
 
-Die gemeinsame Bildsammlung enthält 169 zugeordnete Farbvarianten, darunter 35 neu eingebundene Motive vom 01.–04.11.2026. Windows und Android verwenden dieselben PNGs und Zuordnungen. Das Bild zum freien Namen „Brindle Blau-Creme“ ergänzt keine Katalogfarbe und keine Genformel.
+Die gemeinsame Bildsammlung enthält 507 zugeordnete Varianten, darunter 136 neue Glatthaar- und Rosetten-Motive für Schwarz-/Blau-Kombinationen vom 08.12.2026. Windows und Android verwenden dieselben PNGs und Zuordnungen. Bildzuordnungen ergänzen keine Katalogfarben und keine Genformeln.
 
 
 ## Tierpakete: Meeris weitergeben
@@ -453,3 +455,9 @@ Ab Windows **2.0.22** und Companion **2.0.16** kannst du unter **Schrift & Lesba
 Der **Lesemodus** stellt Beschriftungen und Hilfetexte auf normale Leseschrift um; große Überschriften und Knöpfe bleiben pixelig. Eingabefelder behalten ihre normale Schrift. Die Vorschau zeigt den Entwurf sofort, **Übernehmen** speichert ihn, **Abbrechen** behält die bisherige Auswahl.
 
 Die Auswahl gilt nur auf dem jeweiligen Gerät und wird nicht über WLAN synchronisiert. Die Android-Systemschriftgröße bleibt zusätzlich wirksam. Gedruckte Stammbäume und Karten behalten ihre Gestaltung. In Bildern enthaltene und separat gezeichnete Diagramm-/Ziertexte werden nicht pauschal ersetzt.
+
+## Tierfotos anpassen und schneller zum Stammbaum
+
+Ab Windows 2.0.23 und Companion 2.0.17 öffnet sich beim Hinzufügen von Tierfotos ein Fotoeditor mit Ausschnitt, Zoom, Drehen, Spiegeln und Seitenverhältnissen. Erst **Foto übernehmen** bestätigt die Bearbeitung. Vorhandene Profilfotos über **Anpassen** bearbeiten. Das gespeicherte Bild wird wie andere Tierfotos mit dem PC abgeglichen.
+
+Am PC unter **Meine Meeris** ein Tier mit rechts anklicken und **Stammbaum anzeigen** wählen. Die Ansicht springt direkt zu diesem Tier, auch wenn vorher ein anderer Stammbaum-Suchfilter aktiv war. **Bearbeiten** und **Pixel Meeri anpassen** sind ebenfalls im Rechtsklick-Menü erreichbar. Die 136 neuen Pixel-Motive werden anhand der bestehenden Rassen-/Farbzuordnung automatisch gewählt.
