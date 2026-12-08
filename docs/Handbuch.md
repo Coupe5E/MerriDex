@@ -461,3 +461,8 @@ Die Auswahl gilt nur auf dem jeweiligen Gerät und wird nicht über WLAN synchro
 Ab Windows 2.0.23 und Companion 2.0.17 öffnet sich beim Hinzufügen von Tierfotos ein Fotoeditor mit Ausschnitt, Zoom, Drehen, Spiegeln und Seitenverhältnissen. Erst **Foto übernehmen** bestätigt die Bearbeitung. Vorhandene Profilfotos über **Anpassen** bearbeiten. Das gespeicherte Bild wird wie andere Tierfotos mit dem PC abgeglichen.
 
 Am PC unter **Meine Meeris** ein Tier mit rechts anklicken und **Stammbaum anzeigen** wählen. Die Ansicht springt direkt zu diesem Tier, auch wenn vorher ein anderer Stammbaum-Suchfilter aktiv war. **Bearbeiten** und **Pixel Meeri anpassen** sind ebenfalls im Rechtsklick-Menü erreichbar. Die 136 neuen Pixel-Motive werden anhand der bestehenden Rassen-/Farbzuordnung automatisch gewählt.
+
+
+## Einmaliger Hinweis zum Android-Update
+
+Windows 2.0.24 zeigt beim ersten Start einmal einen Hinweis zum manuellen Wechsel auf Companion 2.0.17. **Android-Download öffnen** führt zur GitHub-Seite. **Alles klar!** oder das Schließen über das X merkt die Anzeige lokal im Windows-Benutzerkonto; beim nächsten Start erscheint sie nicht erneut. Der Anzeigezustand wird nicht mit dem Handy synchronisiert. Companion bleibt bei 2.0.17. Die Hinweise zur Installation über die bestehende App gelten weiterhin.
