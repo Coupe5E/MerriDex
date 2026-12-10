@@ -1,6 +1,6 @@
 # MeeriDEX · Handbuch und Hilfe
 
-[Zurück zur Startseite](../README.md) · [Windows herunterladen](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android herunterladen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.17)
+[Zurück zur Startseite](../README.md) · [Windows herunterladen](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android herunterladen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.18)
 
 Hier findest du die ausführlichen Installationsschritte und Hilfen. Die kurze Vorstellung und alle Downloads stehen auf der Startseite.
 
@@ -108,8 +108,8 @@ Ab 1.7.4 öffnet eine fehlgeschlagene Online-Aktivierung einen Diagnose-Dialog m
 
 ### Android installieren – Schritt für Schritt
 
-1. Diese GitHub-Seite **auf dem Android-Handy** öffnen und zum [Companion-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.17) wechseln.
-2. **Assets** aufklappen und die Datei **`MeeriDex-Companion-2.0.17-test.apk`** laden. Nicht die `.sha256`-Datei und nicht „Source code“ wählen.
+1. Diese GitHub-Seite **auf dem Android-Handy** öffnen und zum [Companion-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.18) wechseln.
+2. **Assets** aufklappen und die Datei **`MeeriDex-Companion-2.0.18-test.apk`** laden. Nicht die `.sha256`-Datei und nicht „Source code“ wählen.
 3. Die heruntergeladene APK über die Downloadmeldung oder die Dateien-App im Ordner **Downloads** öffnen.
 4. Meldet Android, dass diese Quelle keine Apps installieren darf, über die angezeigten **Einstellungen** die Installation für genau den verwendeten Browser oder die Dateien-App erlauben. Die Einstellung heißt je nach Gerät **Unbekannte Apps installieren** oder **Aus dieser Quelle zulassen**; häufig unter **Einstellungen → Apps → Spezieller App-Zugriff**. Nur für eine bewusst gewählte vertrauenswürdige Quelle freigeben. Hersteller und Android-Version können andere Bezeichnungen verwenden.
 5. Zur APK zurückkehren und **Installieren** wählen. Eine angebotene Sicherheitsprüfung abwarten. Beachte bei weiteren Meldungen den folgenden Abschnitt.
@@ -153,7 +153,7 @@ Offizielle Hinweise: [Apps aus anderen Quellen herunterladen](https://support.go
 
 1. PC und Handy mit demselben **privaten lokalen Netzwerk** verbinden; ein per LAN angeschlossener PC im selben Heimnetz ist ebenfalls möglich.
 2. Am PC **Sync** öffnen. Falls nötig die passende lokale IP-Adresse auswählen und die angebotene **Netzwerkfreigabe** bestätigen. Windows fragt für die Einrichtung nach Administratorrechten; die normale Tierverwaltung benötigt sie nicht.
-3. In der App oben links das Menü öffnen und **PC verbinden / QR-Code scannen** wählen. Den PC-QR-Code scannen oder den angezeigten Kopplungscode verwenden. Er gilt fünf Minuten.
+3. In der App oben links das Menü öffnen und **Mit PC synchronisieren** wählen; bei der ersten Verbindung **QR-Code scannen** öffnen. Den PC-QR-Code scannen oder den angezeigten Kopplungscode verwenden. Er gilt fünf Minuten.
 4. Die neue Handy-Anfrage am PC bestätigen. Bei Konflikten oder Löschungen die Auswahl am PC sorgfältig prüfen: Es wird jeweils das vollständige Tierprofil ausgewählt, nicht jedes Feld einzeln gemischt.
 5. Beide Abschlussmeldungen abwarten. Später am PC erneut **Sync** öffnen und in der App **Mit PC synchronisieren** wählen. Bei einem Abbruch erneut synchronisieren und mögliche Rückfragen beachten.
 
@@ -166,7 +166,7 @@ Offizielle Hinweise: [Apps aus anderen Quellen herunterladen](https://support.go
 - Bei geänderter PC-IP neu koppeln bzw. den frischen QR-Code scannen. Den QR-/Kopplungscode nur dem eigenen Handy zeigen.
 - **Keine Router-Portweiterleitung einrichten:** Dieser Abgleich ist für das lokale Netz gedacht und benötigt keine Freigabe ins Internet.
 
-Der Abgleich überträgt Tierprofile und Fotos in beide Richtungen verschlüsselt. Das Züchterprofil wird vom PC zur App übertragen; Verpaarungslisten und Programmeinstellungen werden nicht abgeglichen. Vor dem Speichern eines Abgleichs erstellt der PC ZIP- und Excel-Sicherungen. Trotzdem ersetzen Synchronisierung und interne Sicherungen keine zusätzliche Kopie auf einem anderen Datenträger.
+Der Abgleich überträgt Tierprofile und Fotos in beide Richtungen verschlüsselt. Das Züchterprofil wird vom PC zur App übertragen. Ab Windows 2.0.25 und Companion 2.0.18 werden auch Verpaarungen und Zuchtgruppen in beide Richtungen abgeglichen; persönliche Programmeinstellungen bleiben gerätespezifisch. Companion 2.0.18 benötigt für den WLAN-Abgleich Windows ab 2.0.25. Vor dem Speichern eines Abgleichs erstellt der PC ZIP- und Excel-Sicherungen. Trotzdem ersetzen Synchronisierung und interne Sicherungen keine zusätzliche Kopie auf einem anderen Datenträger.
 
 ## Eigene Tiere und Stammbaum richtig anlegen
 
@@ -206,13 +206,13 @@ Außergewöhnlich lange Angaben werden nicht still abgeschnitten: Bei zu umfangr
 
 ## Würfe auf PC und Android
 
-Ab **MeeriDEX 1.8.0 / Companion 0.8.0** gibt es eine Wurfliste im gewohnten Pixelstil: am PC unter **Verpaarungen → Würfe**, auf Android im Menü **Würfe**.
+Ab **MeeriDEX 1.8.0 / Companion 0.8.0** gibt es eine Wurfliste im gewohnten Pixelstil: am PC unter **Verpaarungen → Würfe**, auf Android unter **Verpaarungen → Würfe**.
 
 - Eigene Würfe erscheinen automatisch aus **gleicher Mutter, gleichem Vater, gleichem Geburtsdatum und gleichem Geburtsort**, wenn der Ort zum **Züchterprofil / Zuchtort** passt. Groß-/Kleinschreibung und zusätzliche Leerzeichen spielen dabei keine Rolle. Beide Eltern müssen verknüpft sein. Auf Android gelten die eigenen beziehungsweise vom PC übernommenen Geburtsort-Vorgaben.
 - Automatische Einträge werden aus den vorhandenen Tierprofilen abgeleitet und als **[Auto]** gekennzeichnet. Beim Bearbeiten und Speichern entsteht ein eigener Wurfeintrag. Fehlendes Geschlecht wird nicht geraten; entsprechende Tiere sind in den Notizen genannt und noch nicht als M/W zugeordnet.
 - Die Quote **0/0/0** bedeutet **Männlich / Weiblich / Totgeburten**. Totgeburten sind aus den Profilen nicht ableitbar und müssen ergänzt werden. Ein später verstorbenes Jungtier bleibt in der ursprünglichen M/W-Geburtsbilanz.
 - Würfe lassen sich auch manuell mit Mutter, optionalem Vater, Wurfdatum, Geburtsort und Notizen anlegen. Vorhandene Jungtiere können zugeordnet werden. Auf Wunsch werden fehlende lebend geborene Profile aus der Quote mit vorläufigen Namen und Elternverknüpfung angelegt. Anschließend die normalen Tierprofile öffnen und Namen, Fotos, Farbe usw. ergänzen. Totgeburten erzeugen keine automatischen Tierprofile.
-- **Wurf aus Verpaarung** übernimmt den Bezug zur Gruppe. Bei mehreren Weibchen pro Gruppe jeden Wurf mit seiner tatsächlichen Mutter erfassen. Den wirklichen Trenntermin getrennt vom Geburtsdatum angeben. Auf Android stehen die PC-Verpaarungen nach einem Sync zur Verfügung; ohne vorherigen Sync ist eine manuelle Erfassung möglich.
+- **Wurf aus Verpaarung** übernimmt den Bezug zur Gruppe. Bei mehreren Weibchen pro Gruppe jeden Wurf mit seiner tatsächlichen Mutter erfassen. Den wirklichen Trenntermin getrennt vom Geburtsdatum angeben. Auf Android können Verpaarungen ab 2.0.18 selbst angelegt oder per Sync übernommen werden; eine manuelle Wurferfassung ist ebenfalls möglich.
 - Gespeicherte Würfe gehören zur Historie der Mutter. SQLite, ZIP, Excel und WLAN übertragen die Daten und Jungtierzuordnungen. Konflikte betreffen das vollständige Tierprofil; unterschiedliche Trenntermine werden nicht still überschrieben. Für den Abgleich beide Programme aktualisieren. Das Löschen eines Wurfeintrags löscht keine Tierprofile und öffnet keine beendete Verpaarung erneut. Aus vorhandenen Profilen kann weiterhin ein automatischer Eintrag erscheinen.
 
 ## Abgabemappe als PDF
@@ -323,7 +323,7 @@ Keine persönlichen Tierkarteien, Datenbanken, Kontaktdaten, Zugriffsschlüssel 
 
 **Gewichte aus MeeriPro3:** Einzelne unplausible Messungen verhindern nicht die Übernahme der übrigen Tiere. Fehlende oder ungültige Datumsangaben, Messungen vor Geburt oder in der Zukunft, Gewichte außerhalb von über 0 bis 10000 g und zusätzliche Messungen am selben Tag werden mit Hinweis zur Nachprüfung erhalten. Die Originalwerte stehen in den Tiernotizen und im Importbericht; gültige Messungen werden ins Gewichtsarchiv übernommen. Es werden keine Datums- oder Gewichtswerte geraten.
 
-*Stand: 04.11.2026 · MeeriDEX 1.9.34 / Companion 0.8.13.*
+*Stand: 10.12.2026 · MeeriDEX 2.0.25 / Companion 2.0.18.*
 
 
 ## Genetik verstehen und WurfOrakel
@@ -466,3 +466,18 @@ Am PC unter **Meine Meeris** ein Tier mit rechts anklicken und **Stammbaum anzei
 ## Einmaliger Hinweis zum Android-Update
 
 Windows 2.0.24 zeigt beim ersten Start einmal einen Hinweis zum manuellen Wechsel auf Companion 2.0.17. **Android-Download öffnen** führt zur GitHub-Seite. **Alles klar!** oder das Schließen über das X merkt die Anzeige lokal im Windows-Benutzerkonto; beim nächsten Start erscheint sie nicht erneut. Der Anzeigezustand wird nicht mit dem Handy synchronisiert. Companion bleibt bei 2.0.17. Die Hinweise zur Installation über die bestehende App gelten weiterhin.
+
+
+## Verpaarungen und Zuchtgruppen unterwegs
+
+Ab Windows **2.0.25** und Companion **2.0.18** verwaltest du beide Gruppenarten auch auf Android. Für den neuen WLAN-Abgleich zuerst den PC aktualisieren. Die neue App weist eine ältere Gegenstelle vor dem Hochladen ab; offline kannst du weiterhin arbeiten.
+
+Das Hauptmenü folgt den Bereichen der Windows-Seitenleiste. Werkzeuge, Import/Export, Verbindungshilfen und Einstellungen findest du unter **Optionen**. Würfe liegen unter **Verpaarungen → Würfe**. Noch nicht vollständig portierte Desktop-Funktionen werden im jeweiligen Bereich erklärt.
+
+Unter **Verpaarungen → + Verpaarung anlegen** Käfig, Beginn, optionalen Trenntermin, Tiere und Notizen eingeben. Neue Tiere kommen aus deinem Bestand; vorhandene frühere Mitglieder bleiben auswählbar. Bekannte Geschlechter, Kastration, höchstens ein unkastrierter Bock und überschneidende Zeiträume werden wie am PC geprüft. Geburtsschätzungen und dokumentierte Familienhinweise bestätigen weder eine Trächtigkeit noch eine Vererbung. Aus einer Gruppe direkt **Wurf aus dieser Verpaarung erfassen** wählen.
+
+**Beendete Verpaarungen** aufklappen und einzeln oder über die Auswahl nach Bestätigung löschen. Tiere, Wurfstatistiken, Jungtiere und Fotos bleiben erhalten. Historische Käfig- und Trenndaten bleiben beim Wurf verfügbar. Bei Änderungen am Trenntermin werden passende zugehörige Wurfeinträge fortgeschrieben.
+
+Unter **Zuchtgruppen** frei benannte Gruppen mit Fell, Farbe, Notizen und Mitgliedern pflegen. Ein Tier darf in mehreren Gruppen sein. Eine Zuchtgruppe ist keine Verpaarung und erzeugt keinen Wurf. Eine Gruppenlöschung entfernt keine Tierprofile. Die Suche berücksichtigt Namen und Nummern; ausgewählte Tiere bleiben beim Filtern und Drehen erhalten.
+
+Beim WLAN-Sync werden Anlage, Bearbeitung und bestätigte Löschungen übertragen. Unterschiedliche Bearbeitungen werden am PC mit verständlichen Feldern zur Auswahl angezeigt. Eine bloß andere Reihenfolge derselben Mitglieder löst keinen Konflikt aus. Änderungen während des Speicherns werden erkannt. Tierprofile und beide Gruppenarten werden pro Gerät gemeinsam in SQLite gespeichert; vor dem Abgleich entstehen weiter Sicherungen. Ältere unveränderte Handy-Anzeigen überschreiben keine neuen PC-Gruppen. Vor der ersten Umstellung wird der bisherige Gruppenstand zusätzlich gesichert.
