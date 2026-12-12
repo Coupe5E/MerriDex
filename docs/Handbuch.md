@@ -1,6 +1,6 @@
 # MeeriDEX · Handbuch und Hilfe
 
-[Zurück zur Startseite](../README.md) · [Windows herunterladen](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android herunterladen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.18)
+[Zurück zur Startseite](../README.md) · [Windows herunterladen](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android herunterladen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.19)
 
 Hier findest du die ausführlichen Installationsschritte und Hilfen. Die kurze Vorstellung und alle Downloads stehen auf der Startseite.
 
@@ -108,8 +108,8 @@ Ab 1.7.4 öffnet eine fehlgeschlagene Online-Aktivierung einen Diagnose-Dialog m
 
 ### Android installieren – Schritt für Schritt
 
-1. Diese GitHub-Seite **auf dem Android-Handy** öffnen und zum [Companion-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.18) wechseln.
-2. **Assets** aufklappen und die Datei **`MeeriDex-Companion-2.0.18-test.apk`** laden. Nicht die `.sha256`-Datei und nicht „Source code“ wählen.
+1. Diese GitHub-Seite **auf dem Android-Handy** öffnen und zum [Companion-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.19) wechseln.
+2. **Assets** aufklappen und die Datei **`MeeriDex-Companion-2.0.19-test.apk`** laden. Nicht die `.sha256`-Datei und nicht „Source code“ wählen.
 3. Die heruntergeladene APK über die Downloadmeldung oder die Dateien-App im Ordner **Downloads** öffnen.
 4. Meldet Android, dass diese Quelle keine Apps installieren darf, über die angezeigten **Einstellungen** die Installation für genau den verwendeten Browser oder die Dateien-App erlauben. Die Einstellung heißt je nach Gerät **Unbekannte Apps installieren** oder **Aus dieser Quelle zulassen**; häufig unter **Einstellungen → Apps → Spezieller App-Zugriff**. Nur für eine bewusst gewählte vertrauenswürdige Quelle freigeben. Hersteller und Android-Version können andere Bezeichnungen verwenden.
 5. Zur APK zurückkehren und **Installieren** wählen. Eine angebotene Sicherheitsprüfung abwarten. Beachte bei weiteren Meldungen den folgenden Abschnitt.
@@ -323,7 +323,7 @@ Keine persönlichen Tierkarteien, Datenbanken, Kontaktdaten, Zugriffsschlüssel 
 
 **Gewichte aus MeeriPro3:** Einzelne unplausible Messungen verhindern nicht die Übernahme der übrigen Tiere. Fehlende oder ungültige Datumsangaben, Messungen vor Geburt oder in der Zukunft, Gewichte außerhalb von über 0 bis 10000 g und zusätzliche Messungen am selben Tag werden mit Hinweis zur Nachprüfung erhalten. Die Originalwerte stehen in den Tiernotizen und im Importbericht; gültige Messungen werden ins Gewichtsarchiv übernommen. Es werden keine Datums- oder Gewichtswerte geraten.
 
-*Stand: 10.12.2026 · MeeriDEX 2.0.25 / Companion 2.0.18.*
+*Stand: 12.12.2026 · MeeriDEX 2.0.26 / Companion 2.0.19.*
 
 
 ## Genetik verstehen und WurfOrakel
@@ -481,3 +481,27 @@ Unter **Verpaarungen → + Verpaarung anlegen** Käfig, Beginn, optionalen Trenn
 Unter **Zuchtgruppen** frei benannte Gruppen mit Fell, Farbe, Notizen und Mitgliedern pflegen. Ein Tier darf in mehreren Gruppen sein. Eine Zuchtgruppe ist keine Verpaarung und erzeugt keinen Wurf. Eine Gruppenlöschung entfernt keine Tierprofile. Die Suche berücksichtigt Namen und Nummern; ausgewählte Tiere bleiben beim Filtern und Drehen erhalten.
 
 Beim WLAN-Sync werden Anlage, Bearbeitung und bestätigte Löschungen übertragen. Unterschiedliche Bearbeitungen werden am PC mit verständlichen Feldern zur Auswahl angezeigt. Eine bloß andere Reihenfolge derselben Mitglieder löst keinen Konflikt aus. Änderungen während des Speicherns werden erkannt. Tierprofile und beide Gruppenarten werden pro Gerät gemeinsam in SQLite gespeichert; vor dem Abgleich entstehen weiter Sicherungen. Ältere unveränderte Handy-Anzeigen überschreiben keine neuen PC-Gruppen. Vor der ersten Umstellung wird der bisherige Gruppenstand zusätzlich gesichert.
+
+
+## Windows-Update: ältere Rückfalldatei blockiert den Austausch
+
+Die Meldung „Die Datei, die ersetzt werden soll, kann nicht entfernt werden“ kann bei einer gesperrten oder schreibgeschützten älteren `MeeriDEX.previous.exe` auftreten. Die Korrektur ist in Windows 2.0.26 und Starthelfer 1.0.1 enthalten.
+
+MeeriDEX schließen und das [Setup 2.0.26](https://github.com/Coupe5E/MerriDex/releases/download/v2.0.26/MeeriDEX-Setup.exe) einmal über die bestehende Installation laufen lassen. Dadurch wird der geschützte Starthelfer ersetzt; die Programm-EXE allein aktualisiert ihn nicht. Die vorhandene Kartei wird weiterverwendet. Eine vorherige Deinstallation oder eine Änderung der Ordnerrechte ist nicht erforderlich.
+
+Der korrigierte Helfer sichert die aktive Programmversion zunächst als `MeeriDEX.previous-<Kennung>.exe`. Nach erfolgreicher Versions- und SHA-Prüfung wird nach Möglichkeit wieder `MeeriDEX.previous.exe` verwendet. Bei einer blockierten älteren Datei bleiben beide Rückfallversionen erhalten. Normale Updates verwenden weiterhin nur den EXE-Austausch; der Installer startet im Programm nach ausdrücklicher Auswahl.
+
+## Krankenstation auf Android
+
+Ab Companion **2.0.19** kannst du Gesundheitsverläufe mobil pflegen und mit Windows ab 2.0.25 abgleichen.
+
+1. Im Hauptmenü **Krankenstation** öffnen und das Meeri auswählen. Die Suche findet Namen, Rasse und Nummer. Auch frühere Tiere und Stammbaumtiere sind erreichbar.
+2. **+ Befund / Beobachtung** wählen. Bezeichnung, Beginn beziehungsweise Erfassungstag, optionales Ende, Status, Diagnosestand, Tierarzt/Praxis, Behandlung/Verlauf und Notizen eingeben. Vorlagen sind Vorschläge; eigene Bezeichnungen bleiben möglich.
+3. **Verlauf speichern** übernimmt den Eintrag lokal. Beim nächsten WLAN-Abgleich wird er mit dem PC synchronisiert.
+4. Über **Eintrag bearbeiten** ändern oder **Eintrag entfernen** wählen und bestätigen. Vor dem Entfernen wird die lokale Kartei gesichert.
+
+Unter **Ansicht & Filter** kannst du den Verlauf durchsuchen, nach Aktiv/Chronisch/Abgeschlossen filtern und Vorfahren/Nachkommen für 1–6 Generationen einbeziehen. Jede Karte nennt das zugehörige Tier. Ein Eintrag eines Verwandten wird bei diesem Tier bearbeitet.
+
+Im Tierprofil führt **Krankenverlauf öffnen / bearbeiten** direkt zur Krankenstation. Ein leerer Verlauf bedeutet lediglich, dass noch keine Angaben erfasst sind. Beobachtungen sind keine bestätigten Diagnosen; die Maske dient der Dokumentation.
+
+Zwischenzeitlich geänderte Einträge werden beim lokalen Speichern erkannt und die Eingaben bleiben im Fenster. Entwürfe bleiben auch beim Drehen des Handys erhalten. Bei gleichzeitigen Änderungen auf beiden Geräten gilt weiterhin die Auswahl des gesamten Tierprofils am PC.
