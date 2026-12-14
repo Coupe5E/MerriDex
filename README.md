@@ -10,10 +10,10 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
 
 <p align="center">
   <a href="https://github.com/Coupe5E/MerriDex/releases/latest/download/MeeriDEX-Setup.exe"><img src="docs/assets/windows-download.svg" alt="MeeriDEX für Windows installieren – Setup" width="280"></a>
-  <a href="https://github.com/Coupe5E/MerriDex/releases/download/companion-v2.0.20/MeeriDex-Companion-2.0.20-test.apk"><img src="docs/assets/android-download.svg" alt="MeeriDex Companion für Android herunterladen – Test-APK" width="280"></a>
+  <a href="https://github.com/Coupe5E/MerriDex/releases/download/companion-v2.0.21/MeeriDex-Companion-2.0.21-test.apk"><img src="docs/assets/android-download.svg" alt="MeeriDex Companion für Android herunterladen – Test-APK" width="280"></a>
 </p>
 
-**Aktuelle Downloads:** Windows **2.0.26** · Android **2.0.20**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
+**Aktuelle Downloads** · Windows **2.0.27** · Android **2.0.21** · [Versionshinweise und ältere Downloads](https://github.com/Coupe5E/MerriDex/releases)
 
 | Am Windows-PC einziehen | Auf Android loslegen |
 | --- | --- |
@@ -23,9 +23,11 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
 
 ### Neu installieren oder vorhandene Version aktualisieren
 
-**Neu hier?** Den Windows-Installer oben starten, Windows bestätigen und MeeriDEX öffnen. Der Installer legt die Verknüpfungen an; die Kartei liegt automatisch im beschreibbaren Benutzerordner.
+**Neu hier?** Starte den Windows-Installer oben, bestätige die Windows-Abfrage und öffne MeeriDEX. Das Setup legt die Verknüpfungen an. Deine Kartei liegt im Benutzerordner.
 
-**Schon eine Kartei vorhanden?** MeeriDEX schließen und denselben Installer starten. Ab 1.9.35 wird eine eindeutig gefundene bisherige Kartei automatisch mit Fotos und Profil geprüft übernommen – einschließlich ZIP- und Excel-Sicherung. Bei mehreren unterschiedlichen Karteien wählst du einmal die passende aus. Die ursprünglichen Daten bleiben erhalten. [Umzug und Hilfe](docs/Handbuch.md#von-einer-alten-version-umziehen).
+**Schon installiert?** Wähle **Updates prüfen**. Bei regulären Windows-Updates sichert MeeriDEX die Kartei als ZIP und Excel und tauscht nur die Programm-EXE aus. Für individuelle Trenntermine aktualisiere bitte auch Companion auf dem Handy.
+
+**Du ziehst mit einer alten Kartei um?** Schließe MeeriDEX und starte den aktuellen Installer. Ab 1.9.35 prüft und sichert MeeriDEX eine eindeutig gefundene Kartei und übernimmt sie mit Fotos und Profil. Bei mehreren unterschiedlichen Karteien wählst du die passende aus. Die ursprünglichen Daten bleiben erhalten. [Umzug und Hilfe](docs/Handbuch.md#von-einer-alten-version-umziehen).
 
 **„Zugriff auf den Pfad verweigert“ bei einem alten Update?** Einmal den aktuellen Installer oben starten. Keine Ordnerrechte ändern und MeeriDEX nicht dauerhaft als Administrator ausführen. Bereits verteilte alte Programmdateien erhalten diese Hilfe erst mit dem Update.
 
@@ -34,7 +36,7 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
 
 **Voraussetzungen:** Windows 10/11 mit .NET Framework 4.8 oder passender neuerer 4.x-Laufzeit · Android ab 8.0. **Beide Programme sind kostenlos. Windows benötigt die vorhandene persönliche Aktivierung; Android kommt ohne Aktivierung aus.** Companion ist eine Testversion außerhalb des Play Stores.
 
-[Windows-Installer / Releasehinweise](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.20) · [.NET von Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-offline-installer)
+[Windows-Release](https://github.com/Coupe5E/MerriDex/releases/latest) · [Portable Windows-EXE](https://github.com/Coupe5E/MerriDex/releases/latest/download/MeeriDEX.exe) · [Android-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.21) · [.NET von Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-offline-installer)
 
 **Ausführliche Installationsanleitung:** [Windows Schritt für Schritt](docs/Handbuch.md#desktop-installieren-und-aktualisieren) · [SmartScreen-Hilfe](docs/Handbuch.md#windows-smartscreen-beim-download-oder-start) · [Android Schritt für Schritt & Warnmeldungen](docs/Handbuch.md#android-installieren--schritt-für-schritt) · [Windows 7](docs/Handbuch.md#hinweis-zu-windows-7)
 
@@ -55,7 +57,7 @@ Bei Windows-Versionen bis 1.9.15 den aktuellen Installer einmal manuell herunter
 
 ## Hilfe beim Windows-Update
 
-**Bei „Die Datei, die ersetzt werden soll, kann nicht entfernt werden“:** MeeriDEX schließen und den [aktuellen Windows-Installer](https://github.com/Coupe5E/MerriDex/releases/download/v2.0.26/MeeriDEX-Setup.exe) einmal über die bestehende Installation laufen lassen. Dadurch wird auch der geschützte Starthelfer aktualisiert. Die Programm-EXE allein aktualisiert diesen Helfer nicht. Die vorhandene Kartei wird weiterverwendet.
+**Bei „Die Datei, die ersetzt werden soll, kann nicht entfernt werden“:** MeeriDEX schließen und den [aktuellen Windows-Installer](https://github.com/Coupe5E/MerriDex/releases/latest/download/MeeriDEX-Setup.exe) einmal über die bestehende Installation laufen lassen. Dadurch wird auch der geschützte Starthelfer aktualisiert. Die Programm-EXE allein aktualisiert diesen Helfer nicht. Die vorhandene Kartei wird weiterverwendet.
 
 ## Ein Blick in dein Meeri-Nest
 
@@ -74,7 +76,7 @@ Bei Windows-Versionen bis 1.9.15 den aktuellen Installer einmal manuell herunter
 | **Finanzen** | Einkaufswerte, Abgabepreise und frei benennbare Einnahmen sowie Ausgaben erfassen, eigene Buchungen bearbeiten oder löschen und den Saldo im rot-grünen Verlauf verfolgen. Verkaufspreise auch direkt in Finanzen bearbeiten; der Abgabebereich bleibt synchron. Finanzdaten lassen sich mit Companion abgleichen. |
 | **Gewicht & Erinnerungen** | Messungen mit Datum erfassen und als Verlauf ansehen. Eigene Aufgaben mit Termin, Wiederholung und Notizen anlegen, abhaken oder verschieben. |
 | **Zuchtgruppen** | Eigene Gruppen mit Fell, Farbe, Notizen und mehreren Mitgliedschaften pro Tier pflegen; mit Companion in beide Richtungen abgleichen. Zuchtgruppen bleiben getrennt von Verpaarungen. |
-| **Verpaarungen & Würfe** | Laufende Käfiggruppen oben ansehen, geplante und beendete Verpaarungen aufklappen und beendete Einträge gesichert löschen. Start- und Enddaten sowie Würfe mit Eltern, Jungtieren und M/W/T-Quote verwalten. |
+| **Verpaarungen & Würfe** | Alle laufenden Verpaarungen auf einen Blick sehen, nach Tier oder Zuchtbuchnummer suchen und für jedes Meeri eigene Eintritts- und Trenntermine festlegen. Bereits getrennte Mütter bleiben für spätere Würfe auswählbar. |
 | **Farben & WurfOrakel** | Rassen, Farbvorlagen und bekannte Trägergene erfassen, Zucht-Favoriten speichern und mögliche Genpaare des Nachwuchses ansehen. Genstatus, Quellen und Stammbaum-Hinweise helfen beim Einordnen. |
 | **Krankenstation** | Befunde, Verdachtsfälle, Behandlungen und Krankheitsverläufe dokumentieren sowie Familienbeziehungen nachsehen. |
 | **Abgabe & MeeriHimmel** | Ausgezogene Tiere mit Datum, Kontaktangaben und optionalem Verkaufspreis verwalten. Bearbeitbare Abgabemappen mit Geburtsurkunde, Schutzvertragsvorlage und Futterliste als PDF erstellen. Verstorbene Meeris behalten ihr Profil, ihre Fotos und ihren Platz im Stammbaum. |
@@ -119,7 +121,7 @@ Unter **Optionen → Kötelparty** ein-/ausschalten und Platz für **1–200 Kö
 | **Adressbuch & Vorschläge** | Züchterkontakte unterwegs pflegen, im Tierprofil auswählen und per WLAN mit dem PC abgleichen. Wiederkehrende Eingaben direkt aus Vorschlägen übernehmen. |
 | **Abgabe** | Tiere vormerken, Abgaben mit Datum, Preis, Gewicht und Kontakt erfassen, bearbeiten oder nach Bestätigung zurücknehmen. |
 | **Finanzen** | Kosten und Einnahmen erfassen, bearbeiten oder löschen und mit dem PC abgleichen. Abgabe und Finanzen verwenden denselben Verkaufspreis. |
-| **Verpaarungen & Zuchtgruppen** | Käfige, Zeiträume und Gruppenzuordnungen mobil bearbeiten; Würfe direkt erfassen, beendete Verpaarungen archivieren und Gruppen nach Bestätigung löschen. Mehrere Zuchtgruppen pro Tier und beidseitiger Sync. |
+| **Verpaarungen & Zuchtgruppen** | Unter **Tiere & Termine** einzelne Meeris aus einer Verpaarung nehmen und ihre Zeiträume bearbeiten. Würfe direkt erfassen, Zuchtgruppen verwalten und Änderungen mit dem PC abgleichen. |
 | **Krankenstation** | Befunde, Beobachtungen und Behandlungen anlegen, bearbeiten oder nach Bestätigung entfernen. Verlaufssuche, Statusfilter, Familienansicht und WLAN-Abgleich mit Windows. |
 | **Menü, WLAN & Updates** | Hauptbereiche wie am PC, Werkzeuge unter Optionen. Lokal arbeiten, später mit dem PC abgleichen und neue APK-Versionen über die App laden. |
 
@@ -138,7 +140,7 @@ Für Updates die neue APK über die vorhandene App installieren. **Nicht vorher 
 
 ## PC & Handy zusammenbringen
 
-**Im selben privaten WLAN, ohne Cloud-Konto für deine Tierkartei.** Companion 2.0.20 benötigt Windows ab 2.0.25 für den WLAN-Abgleich. Für frei erfasste Einnahmen bitte Windows ab 2.0.14 und Companion ab 2.0.10 verwenden. Ein PC am LAN-Kabel im selben Heimnetz funktioniert ebenfalls.
+**Im selben privaten Heimnetz, ohne Cloud-Konto für deine Tierkartei.** Du kannst den PC auch per LAN-Kabel verbinden. Companion 2.0.21 benötigt für den WLAN-Abgleich Windows ab 2.0.25. **Für die Einzeltermine einer Verpaarung brauchst du MeeriDEX ab 2.0.27 und Companion ab 2.0.21.**
 
 1. Am PC **Sync** öffnen und das Fenster offen lassen.
 2. In Companion das Menü öffnen, **Mit PC synchronisieren** wählen und bei der ersten Verbindung den PC-QR-Code scannen.
@@ -175,4 +177,4 @@ MeeriDEX und Companion sind **Closed Source**. Dieses öffentliche Repository is
 
 Die ältere Schreibweise in der GitHub-Adresse bleibt wegen der Update-Kompatibilität erhalten.
 
-*Stand: 14.12.2026 · Windows 2.0.26 · Companion 2.0.20 · [Alle Releases](https://github.com/Coupe5E/MerriDex/releases)*
+*Stand 14.12.2026 · Windows 2.0.27 · Companion 2.0.21 · [Alle Releases](https://github.com/Coupe5E/MerriDex/releases)*

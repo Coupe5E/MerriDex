@@ -1,6 +1,6 @@
 # MeeriDEX · Handbuch und Hilfe
 
-[Zurück zur Startseite](../README.md) · [Windows herunterladen](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android herunterladen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.20)
+[Zurück zur Startseite](../README.md) · [Windows herunterladen](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android herunterladen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.21)
 
 Hier findest du die ausführlichen Installationsschritte und Hilfen. Die kurze Vorstellung und alle Downloads stehen auf der Startseite.
 
@@ -11,7 +11,8 @@ Hier findest du die ausführlichen Installationsschritte und Hilfen. Die kurze V
 - [Android installieren](#android-installieren--schritt-für-schritt) · [Android-Warnungen](#android-warnungen-richtig-einordnen) · [Probleme in der App](#probleme-in-der-app)
 - [WLAN-Sync](#pc-und-app-synchronisieren)
 - [Eigene Tiere und Stammbaum](#eigene-tiere-und-stammbaum-richtig-anlegen) · [A4/PDF](#stammbaum-als-a4-pdf-exportieren-und-drucken)
-- [Würfe](#würfe-auf-pc-und-android) · [Abgabe](#abgabe-übernehmende-personen-und-zuchten) · [MeeriHimmel](#meerihimmel)
+- [Verpaarungen am PC](#laufende-und-beendete-verpaarungen) · [Verpaarungen auf Android](#verpaarungen-und-zuchtgruppen-unterwegs) · [Würfe](#würfe-auf-pc-und-android)
+- [Abgabe](#abgabe-übernehmende-personen-und-zuchten) · [MeeriHimmel](#meerihimmel)
 - [Zuchtlogo](#eigenes-zuchtlogo) · [Chipnummer/TASSO](#chipnummer-prüfen-und-bei-tasso-registrieren) · [MeeriPro3-Import](#meeripro3-datei-oder-zip-übernehmen)
 - [Genstatus und Zucht-Favoriten](#genstatus-herkunft-und-zucht-favoriten)
 - [Tierpakete](#tierpakete-meeris-weitergeben) · [Kalender, Listen und Wurf-Nest](#neues-wurf-nest-kalender-und-tierlisten)
@@ -28,7 +29,7 @@ Hier findest du die ausführlichen Installationsschritte und Hilfen. Die kurze V
 3. Eine bereits eindeutig gefundene Kartei wird ab 1.9.35 automatisch geprüft und gesichert übernommen. Bei mehreren unterschiedlichen Karteien folgt eine Auswahl; ohne gefundene Kartei kannst du den bisherigen Ordner wählen oder neu beginnen.
 4. Falls erforderlich die Lizenz aktivieren und das Züchterprofil vervollständigen.
 
-**Vorhandene Installation aktualisieren:** In MeeriDEX **Updates prüfen** verwenden oder MeeriDEX schließen und denselben aktuellen Installer starten. Vor automatischen Updates erstellt MeeriDEX eine ZIP- und Excel-Sicherung. Nur Installation und Programmupdates benötigen die Windows-Bestätigung; im Alltag läuft MeeriDEX ohne Administratorrechte.
+**Vorhandene Installation aktualisieren** – Wähle **Updates prüfen**. Vor dem Austausch der Programmdatei sichert MeeriDEX deine Kartei als ZIP und Excel. Falls du die Installation manuell wechseln möchtest, schließe MeeriDEX und starte den aktuellen Installer. Im Alltag läuft MeeriDEX ohne Administratorrechte.
 
 Reguläre Updates in MeeriDEX ersetzen die Programm-EXE. Im Programme-Ordner erledigt das der geschützte Starthelfer nach der Windows-Bestätigung. Ab 2.0.7 zeigt MeeriDEX bei einer erforderlichen Reparatur den Grund an. Erst mit **Installer starten** wird das offizielle Setup geladen und ausgeführt. Mit **Später** schließt du den Hinweis.
 
@@ -108,8 +109,8 @@ Ab 1.7.4 öffnet eine fehlgeschlagene Online-Aktivierung einen Diagnose-Dialog m
 
 ### Android installieren – Schritt für Schritt
 
-1. Diese GitHub-Seite **auf dem Android-Handy** öffnen und zum [Companion-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.20) wechseln.
-2. **Assets** aufklappen und die Datei **`MeeriDex-Companion-2.0.20-test.apk`** laden. Nicht die `.sha256`-Datei und nicht „Source code“ wählen.
+1. Diese GitHub-Seite **auf dem Android-Handy** öffnen und zum [Companion-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.21) wechseln.
+2. **Assets** aufklappen und die Datei **`MeeriDex-Companion-2.0.21-test.apk`** laden. Nicht die `.sha256`-Datei und nicht „Source code“ wählen.
 3. Die heruntergeladene APK über die Downloadmeldung oder die Dateien-App im Ordner **Downloads** öffnen.
 4. Meldet Android, dass diese Quelle keine Apps installieren darf, über die angezeigten **Einstellungen** die Installation für genau den verwendeten Browser oder die Dateien-App erlauben. Die Einstellung heißt je nach Gerät **Unbekannte Apps installieren** oder **Aus dieser Quelle zulassen**; häufig unter **Einstellungen → Apps → Spezieller App-Zugriff**. Nur für eine bewusst gewählte vertrauenswürdige Quelle freigeben. Hersteller und Android-Version können andere Bezeichnungen verwenden.
 5. Zur APK zurückkehren und **Installieren** wählen. Eine angebotene Sicherheitsprüfung abwarten. Beachte bei weiteren Meldungen den folgenden Abschnitt.
@@ -154,7 +155,7 @@ Offizielle Hinweise: [Apps aus anderen Quellen herunterladen](https://support.go
 1. PC und Handy mit demselben **privaten lokalen Netzwerk** verbinden; ein per LAN angeschlossener PC im selben Heimnetz ist ebenfalls möglich.
 2. Am PC **Sync** öffnen. Falls nötig die passende lokale IP-Adresse auswählen und die angebotene **Netzwerkfreigabe** bestätigen. Windows fragt für die Einrichtung nach Administratorrechten; die normale Tierverwaltung benötigt sie nicht.
 3. In der App oben links das Menü öffnen und **Mit PC synchronisieren** wählen; bei der ersten Verbindung **QR-Code scannen** öffnen. Den PC-QR-Code scannen oder den angezeigten Kopplungscode verwenden. Er gilt fünf Minuten.
-4. Die neue Handy-Anfrage am PC bestätigen. Bei Konflikten oder Löschungen die Auswahl am PC sorgfältig prüfen: Es wird jeweils das vollständige Tierprofil ausgewählt, nicht jedes Feld einzeln gemischt.
+4. Bestätige die neue Handy-Anfrage am PC. Bei einem Konflikt wählst du jeweils das vollständige Tierprofil oder die gesamte Verpaarung. Vergleiche deshalb auch die Termine der anderen Gruppenmitglieder, bevor du dich entscheidest.
 5. Beide Abschlussmeldungen abwarten. Später am PC erneut **Sync** öffnen und in der App **Mit PC synchronisieren** wählen. Bei einem Abbruch erneut synchronisieren und mögliche Rückfragen beachten.
 
 **Wenn keine Verbindung zustande kommt:**
@@ -166,7 +167,9 @@ Offizielle Hinweise: [Apps aus anderen Quellen herunterladen](https://support.go
 - Bei geänderter PC-IP neu koppeln bzw. den frischen QR-Code scannen. Den QR-/Kopplungscode nur dem eigenen Handy zeigen.
 - **Keine Router-Portweiterleitung einrichten:** Dieser Abgleich ist für das lokale Netz gedacht und benötigt keine Freigabe ins Internet.
 
-Der Abgleich überträgt Tierprofile und Fotos in beide Richtungen verschlüsselt. Das Züchterprofil wird vom PC zur App übertragen. Ab Windows 2.0.25 und Companion 2.0.18 werden auch Verpaarungen und Zuchtgruppen in beide Richtungen abgeglichen; persönliche Programmeinstellungen bleiben gerätespezifisch. Companion 2.0.20 benötigt für den WLAN-Abgleich Windows ab 2.0.25. Vor dem Speichern eines Abgleichs erstellt der PC ZIP- und Excel-Sicherungen. Trotzdem ersetzen Synchronisierung und interne Sicherungen keine zusätzliche Kopie auf einem anderen Datenträger.
+Der verschlüsselte WLAN-Abgleich überträgt Tierprofile, Fotos, Verpaarungen und Zuchtgruppen in beide Richtungen. Das Züchterprofil kommt vom PC zur App. Persönliche Programmeinstellungen bleiben auf dem jeweiligen Gerät. Vor dem Speichern eines Abgleichs erstellt der PC ZIP- und Excel-Sicherungen. Bewahre zusätzlich eine Kopie auf einem anderen Datenträger auf.
+
+**Verpaarungen mit eigenen Terminen pro Tier** benötigen MeeriDEX ab **2.0.27** und Companion ab **2.0.21**. Fehlt diese Funktion auf einem Gerät, hält der Abgleich bei vorhandenen Einzelterminen vor der Datenübernahme an. Aktualisiere das genannte Gerät und starte den Abgleich erneut. Ohne Einzeltermine unterstützt Companion 2.0.21 den WLAN-Abgleich mit Windows ab 2.0.25.
 
 ## Tierprofile und Stammbaum auf Android
 
@@ -222,7 +225,7 @@ Ab **MeeriDEX 1.8.0 / Companion 0.8.0** gibt es eine Wurfliste im gewohnten Pixe
 - Automatische Einträge werden aus den vorhandenen Tierprofilen abgeleitet und als **[Auto]** gekennzeichnet. Beim Bearbeiten und Speichern entsteht ein eigener Wurfeintrag. Fehlendes Geschlecht wird nicht geraten; entsprechende Tiere sind in den Notizen genannt und noch nicht als M/W zugeordnet.
 - Die Quote **0/0/0** bedeutet **Männlich / Weiblich / Totgeburten**. Totgeburten sind aus den Profilen nicht ableitbar und müssen ergänzt werden. Ein später verstorbenes Jungtier bleibt in der ursprünglichen M/W-Geburtsbilanz.
 - Würfe lassen sich auch manuell mit Mutter, optionalem Vater, Wurfdatum, Geburtsort und Notizen anlegen. Vorhandene Jungtiere können zugeordnet werden. Auf Wunsch werden fehlende lebend geborene Profile aus der Quote mit vorläufigen Namen und Elternverknüpfung angelegt. Anschließend die normalen Tierprofile öffnen und Namen, Fotos, Farbe usw. ergänzen. Totgeburten erzeugen keine automatischen Tierprofile.
-- **Wurf aus Verpaarung** übernimmt den Bezug zur Gruppe. Bei mehreren Weibchen pro Gruppe jeden Wurf mit seiner tatsächlichen Mutter erfassen. Den wirklichen Trenntermin getrennt vom Geburtsdatum angeben. Auf Android können Verpaarungen ab 2.0.18 selbst angelegt oder per Sync übernommen werden; eine manuelle Wurferfassung ist ebenfalls möglich.
+- Am PC öffnest du die Verpaarung und klickst auf **+ Wurf**. Auf dem Handy wählst du **Wurf aus dieser Verpaarung erfassen**. Bei mehreren Weibchen wähle für jeden Wurf die tatsächliche Mutter aus. Auch ein bereits getrenntes Weibchen bleibt dafür auswählbar. Trage Geburtsdatum und tatsächlichen Trenntermin getrennt ein. Bei mehreren Weibchen betrifft die Trennoption im Wurfformular nur die ausgewählte Mutter.
 - Gespeicherte Würfe gehören zur Historie der Mutter. SQLite, ZIP, Excel und WLAN übertragen die Daten und Jungtierzuordnungen. Konflikte betreffen das vollständige Tierprofil; unterschiedliche Trenntermine werden nicht still überschrieben. Für den Abgleich beide Programme aktualisieren. Das Löschen eines Wurfeintrags löscht keine Tierprofile und öffnet keine beendete Verpaarung erneut. Aus vorhandenen Profilen kann weiterhin ein automatischer Eintrag erscheinen.
 
 ## Abgabemappe als PDF
@@ -282,9 +285,29 @@ Auch Meerschweinchen können bei TASSO registriert werden. Die Registrierung ist
 
 ## Laufende und beendete Verpaarungen
 
-Ab Windows 2.0.21 zeigt **Verpaarungen** oben nur laufende Käfiggruppen. **Geplante Verpaarungen** stehen in einem eigenen aufklappbaren Bereich. **Beendete Verpaarungen** sind anfangs eingeklappt und stehen ganz unten. Suche und Filter berücksichtigen weiterhin alle Einträge; bei einer gezielten Suche oder dem Statusfilter „Beendet“ öffnet sich der passende Bereich. **Käfige aufklappen** öffnet kein geschlossenes Archiv.
+### Die passende Verpaarung finden
 
-Eine beendete Verpaarung per Rechtsklick mit **Diese beendete Verpaarung löschen …** entfernen. **Beendete löschen …** wählt alle beendeten Einträge aus, auch bei aktivem Filter. Erst die Bestätigung löscht die dort aufgelisteten Einträge; **Doch behalten** bricht ab und ist auch die Standardaktion für Enter und Escape. MeeriDEX erstellt vorher eine ZIP- und Excel-Sicherung. Ein Fehler bei Sicherung oder Speicherung entfernt keine Einträge.
+Unter **Verpaarungen** siehst du am PC links fünf laufende Verpaarungen pro Seite. Die Pfeile blättern weiter. Mit **Alle … zeigen** wechselst du zur Übersicht aller laufenden Verpaarungen. Bei 20 Verpaarungen heißt der Knopf zum Beispiel **Alle 20 zeigen**. Klicke auf eine Karte, um wieder die Einzelansicht zu öffnen.
+
+Die Suche findet Käfige, Namen und Zuchtbuchnummern. Über **Filter** kannst du die Auswahl auf einen Käfig, ein Tier oder einen Status eingrenzen. Geplante und beendete Verpaarungen stehen unten in eigenen aufklappbaren Bereichen. **+ Verpaarung** legt eine neue Gruppe an.
+
+### Ein einzelnes Meeri zieht aus
+
+In der Einzelansicht findest du Bock, Kastraten und Weibchen in getrennten Bereichen. Soll zum Beispiel Luna als einziges von sechs Weibchen ausziehen, gehst du so vor.
+
+1. Klicke mit der rechten Maustaste auf Lunas Karte oder öffne die drei Punkte an ihrer Karte.
+2. Wähle **Aus Verpaarung nehmen …**, prüfe den Trenntermin und klicke auf **Nur dieses Tier trennen**.
+3. Am Trennungstag erscheint Luna unter **Bereits getrennt**. Die anderen fünf Weibchen bleiben aktiv. Über **+ Wurf** kannst du Luna weiterhin als Mutter auswählen.
+
+**Zeitraum bearbeiten …** erlaubt einen eigenen Eintritt und Trenntermin pro Tier. Nimm das Häkchen beim eigenen Trenntermin heraus, wenn wieder das Gruppenende gelten soll. Bei einer laufenden Verpaarung schlägt MeeriDEX für neu hinzukommende Tiere heute als Eintritt vor. Du kannst den Tag anpassen. Für die Prüfung auf Überschneidungen zählt der Trennungstag noch zur bisherigen Verpaarung. Die nächste Verpaarung kann am Folgetag beginnen.
+
+**Zuordnung korrigieren** im Bearbeitungsfenster ist für versehentlich hinzugefügte Tiere gedacht. Für einen Auszug trägst du den Trenntermin ein, damit der bisherige Zeitraum erhalten bleibt.
+
+### Eine Verpaarung beenden oder löschen
+
+Wähle die drei Punkte neben **Bearbeiten** und dann **Gesamte Verpaarung beenden …**. Das Datum gilt für die verbleibenden Tiere. Frühere Trenntermine bleiben erhalten.
+
+Zum Löschen öffnest du das Archiv und klickst mit der rechten Maustaste auf die betreffende Karte. Wähle **Diese beendete Verpaarung löschen …**. **Alle beendeten löschen …** betrifft auch Einträge außerhalb des aktiven Filters. Prüfe die Liste vor der Bestätigung. **Doch behalten** bricht ab. Vor dem Löschen erstellt MeeriDEX eine ZIP- und Excel-Sicherung. Scheitert die Sicherung oder das Speichern, bleiben die Einträge erhalten.
 
 Tiere, gespeicherte Würfe, Jungtiere und Fotos bleiben erhalten. Historische Käfig- und Trenndaten bleiben beim Wurf verfügbar, auch wenn dieser später bearbeitet wird. Beim nächsten WLAN-Abgleich wird der entfernte Verpaarungseintrag als Löschung übertragen. Zwischenzeitlich veränderte Einträge werden nicht mit einem veralteten Dialog überschrieben oder gelöscht.
 
@@ -335,7 +358,7 @@ Keine persönlichen Tierkarteien, Datenbanken, Kontaktdaten, Zugriffsschlüssel 
 
 **Gewichte aus MeeriPro3:** Einzelne unplausible Messungen verhindern nicht die Übernahme der übrigen Tiere. Fehlende oder ungültige Datumsangaben, Messungen vor Geburt oder in der Zukunft, Gewichte außerhalb von über 0 bis 10000 g und zusätzliche Messungen am selben Tag werden mit Hinweis zur Nachprüfung erhalten. Die Originalwerte stehen in den Tiernotizen und im Importbericht; gültige Messungen werden ins Gewichtsarchiv übernommen. Es werden keine Datums- oder Gewichtswerte geraten.
 
-*Stand: 14.12.2026 · MeeriDEX 2.0.26 / Companion 2.0.20.*
+*Stand 14.12.2026 · MeeriDEX 2.0.27 / Companion 2.0.21.*
 
 
 ## Genetik verstehen und WurfOrakel
@@ -369,7 +392,7 @@ Unbekannte oder mehrdeutige Angaben wie bloß „Creme“ oder „Silber“ werd
 
 ## Wurfzeitraum nach dem Beenden einer Verpaarung
 
-Ab Windows 1.9.24 bleibt die Geburtsschätzung bei beendeten Verpaarungen sichtbar. Käfigzeile und Tooltip zeigen das Fenster; nach Auswahl des Zeitraums steht es zusätzlich im Detailbereich. Der Beginn der Verpaarung und der tatsächliche Trenntermin bestimmen weiterhin das bestehende Schätzfenster. Beendet bezeichnet das Ende des Zusammensitzens, nicht das Ende einer möglichen Trächtigkeit. Die Anzeige bestätigt keine Trächtigkeit. Bei Kastratengruppen wird weiterhin keine automatische Geburtsschätzung ausgegeben.
+Die Geburtsschätzung bleibt nach dem Trennen sichtbar. Für jedes Weibchen zählt der Zeitraum, in dem es mit einem möglichen Vater zusammen war. Zieht ein Weibchen später ein oder früher aus, kann sein geschätzter Wurfzeitraum kürzer sein als der der gesamten Gruppe. Am PC siehst du die Schätzung für das einzelne Weibchen im Menü seiner Tierkarte. Eine Schätzung bestätigt keine Trächtigkeit. Für reine Kastratengruppen gibt es keine automatische Geburtsschätzung.
 
 
 ## A4-Stammbaum anpassen
@@ -482,11 +505,19 @@ Windows 2.0.24 zeigt beim ersten Start einmal einen Hinweis zum manuellen Wechse
 
 ## Verpaarungen und Zuchtgruppen unterwegs
 
-Ab Windows **2.0.25** und Companion **2.0.18** verwaltest du beide Gruppenarten auch auf Android. Für den neuen WLAN-Abgleich zuerst den PC aktualisieren. Die neue App weist eine ältere Gegenstelle vor dem Hochladen ab; offline kannst du weiterhin arbeiten.
+Companion zeigt die Verpaarungen als aufklappbare Karten. Für den WLAN-Abgleich der eigenen Eintritts- und Trenntermine aktualisiere den PC auf mindestens **2.0.27** und die App auf mindestens **2.0.21**.
 
 Das Hauptmenü folgt den Bereichen der Windows-Seitenleiste. Werkzeuge, Import/Export, Verbindungshilfen und Einstellungen findest du unter **Optionen**. Würfe liegen unter **Verpaarungen → Würfe**. Noch nicht vollständig portierte Desktop-Funktionen werden im jeweiligen Bereich erklärt.
 
-Unter **Verpaarungen → + Verpaarung anlegen** Käfig, Beginn, optionalen Trenntermin, Tiere und Notizen eingeben. Neue Tiere kommen aus deinem Bestand; vorhandene frühere Mitglieder bleiben auswählbar. Bekannte Geschlechter, Kastration, höchstens ein unkastrierter Bock und überschneidende Zeiträume werden wie am PC geprüft. Geburtsschätzungen und dokumentierte Familienhinweise bestätigen weder eine Trächtigkeit noch eine Vererbung. Aus einer Gruppe direkt **Wurf aus dieser Verpaarung erfassen** wählen.
+Unter **Verpaarungen → + Verpaarung anlegen** trägst du Käfig, Beginn, Tiere und optional den Trenntermin und Notizen ein. Du kannst höchstens einen unkastrierten Bock auswählen. MeeriDEX prüft die Zeiträume der Tiere auf Überschneidungen.
+
+**Einzelne Tiere bearbeiten**
+
+1. Klappe bei der Verpaarung **Tiere & Termine** auf. Bock, Kastraten, Weibchen, geplante Eintritte und bereits getrennte Tiere sind getrennt aufgeführt.
+2. Tippe beim gewünschten Tier auf **Zeitraum bearbeiten**. Gib Eintritt und Austritt im Format TT.MM.JJJJ ein. **Heute aus der Verpaarung nehmen** trägt den heutigen Tag als Austritt ein.
+3. Tippe auf **Zeitraum speichern**. Der Einzeltermin gilt nur für dieses Tier. Ein leeres Feld übernimmt den jeweiligen Gruppentermin. Mit **Gruppentermine übernehmen** setzt du beide Felder zurück.
+
+Mit **Wurf aus dieser Verpaarung erfassen** kannst du auch eine bereits getrennte Mutter auswählen.
 
 **Beendete Verpaarungen** aufklappen und einzeln oder über die Auswahl nach Bestätigung löschen. Tiere, Wurfstatistiken, Jungtiere und Fotos bleiben erhalten. Historische Käfig- und Trenndaten bleiben beim Wurf verfügbar. Bei Änderungen am Trenntermin werden passende zugehörige Wurfeinträge fortgeschrieben.
 
@@ -497,9 +528,9 @@ Beim WLAN-Sync werden Anlage, Bearbeitung und bestätigte Löschungen übertrage
 
 ## Windows-Update: ältere Rückfalldatei blockiert den Austausch
 
-Die Meldung „Die Datei, die ersetzt werden soll, kann nicht entfernt werden“ kann bei einer gesperrten oder schreibgeschützten älteren `MeeriDEX.previous.exe` auftreten. Die Korrektur ist in Windows 2.0.26 und Starthelfer 1.0.1 enthalten.
+Die Meldung „Die Datei, die ersetzt werden soll, kann nicht entfernt werden“ kann bei einer gesperrten oder schreibgeschützten älteren `MeeriDEX.previous.exe` auftreten. Die Korrektur ist seit Windows 2.0.26 und Starthelfer 1.0.1 enthalten.
 
-MeeriDEX schließen und das [Setup 2.0.26](https://github.com/Coupe5E/MerriDex/releases/download/v2.0.26/MeeriDEX-Setup.exe) einmal über die bestehende Installation laufen lassen. Dadurch wird der geschützte Starthelfer ersetzt; die Programm-EXE allein aktualisiert ihn nicht. Die vorhandene Kartei wird weiterverwendet. Eine vorherige Deinstallation oder eine Änderung der Ordnerrechte ist nicht erforderlich.
+Schließe MeeriDEX und führe einmal das [aktuelle Setup](https://github.com/Coupe5E/MerriDex/releases/latest/download/MeeriDEX-Setup.exe) für die bestehende Installation aus. Nur das Setup aktualisiert auch den geschützten Starthelfer. Die Kartei bleibt erhalten. Du brauchst weder MeeriDEX zu deinstallieren noch die Ordnerrechte zu ändern.
 
 Der korrigierte Helfer sichert die aktive Programmversion zunächst als `MeeriDEX.previous-<Kennung>.exe`. Nach erfolgreicher Versions- und SHA-Prüfung wird nach Möglichkeit wieder `MeeriDEX.previous.exe` verwendet. Bei einer blockierten älteren Datei bleiben beide Rückfallversionen erhalten. Normale Updates verwenden weiterhin nur den EXE-Austausch; der Installer startet im Programm nach ausdrücklicher Auswahl.
 
