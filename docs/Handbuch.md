@@ -1,6 +1,6 @@
 # MeeriDEX · Handbuch und Hilfe
 
-[Zurück zur Startseite](../README.md) · [Windows herunterladen](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android herunterladen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.19)
+[Zurück zur Startseite](../README.md) · [Windows herunterladen](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android herunterladen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.20)
 
 Hier findest du die ausführlichen Installationsschritte und Hilfen. Die kurze Vorstellung und alle Downloads stehen auf der Startseite.
 
@@ -108,8 +108,8 @@ Ab 1.7.4 öffnet eine fehlgeschlagene Online-Aktivierung einen Diagnose-Dialog m
 
 ### Android installieren – Schritt für Schritt
 
-1. Diese GitHub-Seite **auf dem Android-Handy** öffnen und zum [Companion-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.19) wechseln.
-2. **Assets** aufklappen und die Datei **`MeeriDex-Companion-2.0.19-test.apk`** laden. Nicht die `.sha256`-Datei und nicht „Source code“ wählen.
+1. Diese GitHub-Seite **auf dem Android-Handy** öffnen und zum [Companion-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.20) wechseln.
+2. **Assets** aufklappen und die Datei **`MeeriDex-Companion-2.0.20-test.apk`** laden. Nicht die `.sha256`-Datei und nicht „Source code“ wählen.
 3. Die heruntergeladene APK über die Downloadmeldung oder die Dateien-App im Ordner **Downloads** öffnen.
 4. Meldet Android, dass diese Quelle keine Apps installieren darf, über die angezeigten **Einstellungen** die Installation für genau den verwendeten Browser oder die Dateien-App erlauben. Die Einstellung heißt je nach Gerät **Unbekannte Apps installieren** oder **Aus dieser Quelle zulassen**; häufig unter **Einstellungen → Apps → Spezieller App-Zugriff**. Nur für eine bewusst gewählte vertrauenswürdige Quelle freigeben. Hersteller und Android-Version können andere Bezeichnungen verwenden.
 5. Zur APK zurückkehren und **Installieren** wählen. Eine angebotene Sicherheitsprüfung abwarten. Beachte bei weiteren Meldungen den folgenden Abschnitt.
@@ -166,7 +166,17 @@ Offizielle Hinweise: [Apps aus anderen Quellen herunterladen](https://support.go
 - Bei geänderter PC-IP neu koppeln bzw. den frischen QR-Code scannen. Den QR-/Kopplungscode nur dem eigenen Handy zeigen.
 - **Keine Router-Portweiterleitung einrichten:** Dieser Abgleich ist für das lokale Netz gedacht und benötigt keine Freigabe ins Internet.
 
-Der Abgleich überträgt Tierprofile und Fotos in beide Richtungen verschlüsselt. Das Züchterprofil wird vom PC zur App übertragen. Ab Windows 2.0.25 und Companion 2.0.18 werden auch Verpaarungen und Zuchtgruppen in beide Richtungen abgeglichen; persönliche Programmeinstellungen bleiben gerätespezifisch. Companion 2.0.18 benötigt für den WLAN-Abgleich Windows ab 2.0.25. Vor dem Speichern eines Abgleichs erstellt der PC ZIP- und Excel-Sicherungen. Trotzdem ersetzen Synchronisierung und interne Sicherungen keine zusätzliche Kopie auf einem anderen Datenträger.
+Der Abgleich überträgt Tierprofile und Fotos in beide Richtungen verschlüsselt. Das Züchterprofil wird vom PC zur App übertragen. Ab Windows 2.0.25 und Companion 2.0.18 werden auch Verpaarungen und Zuchtgruppen in beide Richtungen abgeglichen; persönliche Programmeinstellungen bleiben gerätespezifisch. Companion 2.0.20 benötigt für den WLAN-Abgleich Windows ab 2.0.25. Vor dem Speichern eines Abgleichs erstellt der PC ZIP- und Excel-Sicherungen. Trotzdem ersetzen Synchronisierung und interne Sicherungen keine zusätzliche Kopie auf einem anderen Datenträger.
+
+## Tierprofile und Stammbaum auf Android
+
+Unter **Meine Meeris** ein Tier antippen. Im Reiter **Allgemein** springst du direkt zu Fotos, Gewicht und Einkauf. Unter **Nachkommen** findest du auch Eltern und Geschwister. Bei nur einem gemeinsamen Elternteil ordnet die App Halbgeschwister erst dann sicher zu, wenn beide anderen Eltern bekannt und verschieden sind. Sonst bleibt die Zuordnung offen. Unter **Notizen** bearbeitest du die Profilnotiz. Unter **Preise & Auszeichnungen** findest du Veranstaltungen, Ergebnisse und Fotos.
+
+Öffne **Stammbaum ansehen** im Profil oder wähle ein Tier über **Stammbäume** aus. Verschiebe die Ansicht mit einem Finger und zoome mit zwei Fingern oder über − und +. **Alles anzeigen** zeigt die ganze Familie. Die Prozentzahl bringt dich zum Haupttier zurück. Unter 25 % werden Bilder ausgeblendet.
+
+Tippe auf ein Tier, um das Profil zu öffnen. **Zurück zum Stammbaum** stellt den vorherigen Bildausschnitt wieder her. Halte die Karte eines anderen Tiers gedrückt, um es als Haupttier zu zeigen. Die Verwandtschaft bleibt dabei unverändert.
+
+Unter **Ansicht** wählst du drei bis sechs Generationen einschließlich Haupttier. Nachkommen und Geschwistergruppen kannst du getrennt einblenden. Stelle die Angaben für **Haupttier** und **Vorfahren** unabhängig ein. Letztere gelten auch für Geschwister und Nachkommen. Diese Einstellungen bleiben auf dem jeweiligen Handy.
 
 ## Eigene Tiere und Stammbaum richtig anlegen
 
@@ -243,7 +253,9 @@ Ab **MeeriDEX 1.8.1 / Companion 0.8.1** lassen sich bei einer Abgabe **Name, opt
 
 Am PC unter **Abgabe → Abgabedaten bearbeiten** erfassen oder beim Abgeben direkt ergänzen. Person und Zuchtname stehen in der Abgabeliste und können über **Tier / Person / Zucht** gesucht werden. Die vollständigen Angaben stehen im Tierprofil. **Zurück in Hauptliste** nimmt die Abgabe zurück und entfernt auch die zugehörigen Empfängerangaben.
 
-Auf Android das Profil eines abgegebenen Tiers öffnen und **Übernehmende Person bearbeiten** wählen. Dort können die Kontaktdaten ergänzt oder geändert werden. Abgabedatum, Gewicht und Preis werden weiterhin am PC erfasst. Beim Drehen des Handys bleibt das offene Kontaktformular erhalten.
+Auf Android unter **Abgabe → + Meeri auswählen** ein Tier aus dem Bestand oder ein Jungtier wählen. **Zur Abgabe vormerken** kennzeichnet das Tier, bis es auszieht. Über **Jetzt abgeben** kannst du die Abgabe direkt eintragen. Das Datum ist erforderlich, alle weiteren Angaben sind freiwillig. Wähle die Person aus dem Adressbuch oder trage ihre Daten selbst ein.
+
+Änderungen sind über **Abgabedaten bearbeiten** möglich. Den Preis kannst du auch in **Finanzen** ändern. Lass das Feld leer, wenn der Preis noch offen ist. 0 € steht für eine kostenlose Abgabe. **Abgabe zurücknehmen** erstellt nach deiner Bestätigung eine lokale Sicherung und nimmt das Tier wieder in den Bestand auf. Die Abgabedaten und die zugehörige Einnahme entfallen. Adressbucheintrag, Wurf und Familienbezüge bleiben erhalten.
 
 Die Angaben werden pro Tier gespeichert und über SQLite, ZIP, Excel und WLAN mitgenommen. Normale Profiländerungen erhalten sie. Beim Abgleich werden unterschiedliche Kontaktangaben als Profilkonflikt angezeigt. **Windows und Android gemeinsam aktualisieren**; ältere Versionen werden zum Update aufgefordert, bevor sie neue Kontaktangaben verlieren könnten.
 
@@ -289,7 +301,7 @@ Im geöffneten oder bearbeiteten Tierprofil **Pixel Meeri anpassen** wählen. Di
 
 Vor dem WLAN-Abgleich Windows 2.0.20 und Companion 2.0.15 verwenden. Die App erhält die neue Bildkonfiguration beim Bearbeiten; ihre Darstellung und die Werkstatt gibt es zunächst nur unter Windows. Android zeigt weiterhin seine automatisch zugeordneten Pixel-Meeris.
 
-Ein Wurffoto kann am PC und im Companion beim Wurf ausgewählt werden. Tierprofile am PC enthalten Tabs für Allgemein, Nachkommen, Notizen und Preise & Auszeichnungen. Veranstaltungen und Fotos werden mit der App synchronisiert. Unter „Preise & Auszeichnungen verwalten“ kann Companion ab 2.0.9 ebenfalls Einträge anlegen, bearbeiten und nach Bestätigung löschen. Windows 2.0.13 und Companion 2.0.9 bieten dieselben Vorschläge für Hauptklasse, Rassestandard, Sonderpreise, Unterklassen und Platz 1–3. Eigene Angaben und Einträge ohne Platzierung bleiben möglich. Fotos lassen sich auswählen oder mit der Handykamera aufnehmen. ZIP und Excel enthalten die zugeordneten Bilder. Alte PC- oder App-Versionen müssen für diese Daten zuerst aktualisiert werden.
+Ein Wurffoto kann am PC und im Companion beim Wurf ausgewählt werden. Tierprofile am PC und auf Android enthalten Tabs für Allgemein, Nachkommen, Notizen und Preise & Auszeichnungen. Veranstaltungen und Fotos werden mit der App synchronisiert. Unter „Preise & Auszeichnungen verwalten“ kann Companion ab 2.0.9 ebenfalls Einträge anlegen, bearbeiten und nach Bestätigung löschen. Windows 2.0.13 und Companion 2.0.9 bieten dieselben Vorschläge für Hauptklasse, Rassestandard, Sonderpreise, Unterklassen und Platz 1–3. Eigene Angaben und Einträge ohne Platzierung bleiben möglich. Fotos lassen sich auswählen oder mit der Handykamera aufnehmen. ZIP und Excel enthalten die zugeordneten Bilder. Alte PC- oder App-Versionen müssen für diese Daten zuerst aktualisiert werden.
 
 Im normalen Stammbaum lässt sich die Anzeige der Geschwister abschalten. Im A4-Stammbaum können Geschwister und Auszeichnungen des Haupttiers einzeln für ein zusätzliches Beiblatt ausgewählt werden. Unvollständige Elternangaben werden nicht als gesicherte Voll- oder Halbgeschwisterschaft ausgegeben. Das WurfOrakel berechnet zusätzlich einen Inzuchtkoeffizienten aus dem vorhandenen Stammbaum; unbekannte Eltern gelten im Modell als nicht verwandt, daher ist 0 % bei fehlenden Vorfahren kein Verwandtschaftsnachweis.
 
@@ -323,7 +335,7 @@ Keine persönlichen Tierkarteien, Datenbanken, Kontaktdaten, Zugriffsschlüssel 
 
 **Gewichte aus MeeriPro3:** Einzelne unplausible Messungen verhindern nicht die Übernahme der übrigen Tiere. Fehlende oder ungültige Datumsangaben, Messungen vor Geburt oder in der Zukunft, Gewichte außerhalb von über 0 bis 10000 g und zusätzliche Messungen am selben Tag werden mit Hinweis zur Nachprüfung erhalten. Die Originalwerte stehen in den Tiernotizen und im Importbericht; gültige Messungen werden ins Gewichtsarchiv übernommen. Es werden keine Datums- oder Gewichtswerte geraten.
 
-*Stand: 12.12.2026 · MeeriDEX 2.0.26 / Companion 2.0.19.*
+*Stand: 14.12.2026 · MeeriDEX 2.0.26 / Companion 2.0.20.*
 
 
 ## Genetik verstehen und WurfOrakel

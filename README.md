@@ -10,10 +10,10 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
 
 <p align="center">
   <a href="https://github.com/Coupe5E/MerriDex/releases/latest/download/MeeriDEX-Setup.exe"><img src="docs/assets/windows-download.svg" alt="MeeriDEX für Windows installieren – Setup" width="280"></a>
-  <a href="https://github.com/Coupe5E/MerriDex/releases/download/companion-v2.0.19/MeeriDex-Companion-2.0.19-test.apk"><img src="docs/assets/android-download.svg" alt="MeeriDex Companion für Android herunterladen – Test-APK" width="280"></a>
+  <a href="https://github.com/Coupe5E/MerriDex/releases/download/companion-v2.0.20/MeeriDex-Companion-2.0.20-test.apk"><img src="docs/assets/android-download.svg" alt="MeeriDex Companion für Android herunterladen – Test-APK" width="280"></a>
 </p>
 
-**Aktuelle Downloads:** Windows **2.0.26** · Android **2.0.19**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
+**Aktuelle Downloads:** Windows **2.0.26** · Android **2.0.20**. [Versionshinweise und ältere Downloads stehen unter Releases.](https://github.com/Coupe5E/MerriDex/releases)
 
 | Am Windows-PC einziehen | Auf Android loslegen |
 | --- | --- |
@@ -34,7 +34,7 @@ Ein gemütliches Zuhause für deine Meerschweinchenkartei: **Tiere und Fotos ver
 
 **Voraussetzungen:** Windows 10/11 mit .NET Framework 4.8 oder passender neuerer 4.x-Laufzeit · Android ab 8.0. **Beide Programme sind kostenlos. Windows benötigt die vorhandene persönliche Aktivierung; Android kommt ohne Aktivierung aus.** Companion ist eine Testversion außerhalb des Play Stores.
 
-[Windows-Installer / Releasehinweise](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.19) · [.NET von Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-offline-installer)
+[Windows-Installer / Releasehinweise](https://github.com/Coupe5E/MerriDex/releases/latest) · [Android-Release](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.20) · [.NET von Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/thank-you/net48-offline-installer)
 
 **Ausführliche Installationsanleitung:** [Windows Schritt für Schritt](docs/Handbuch.md#desktop-installieren-und-aktualisieren) · [SmartScreen-Hilfe](docs/Handbuch.md#windows-smartscreen-beim-download-oder-start) · [Android Schritt für Schritt & Warnmeldungen](docs/Handbuch.md#android-installieren--schritt-für-schritt) · [Windows 7](docs/Handbuch.md#hinweis-zu-windows-7)
 
@@ -53,19 +53,9 @@ Bei Windows-Versionen bis 1.9.15 den aktuellen Installer einmal manuell herunter
 
 ---
 
-## Neu in Windows 2.0.26 und Companion 2.0.19
-
-**Ein kleiner Stolperstein beim Windows-Update ist behoben:** Eine gesperrte oder schreibgeschützte ältere Rückfalldatei konnte den Programmaustausch verhindern. MeeriDEX sichert die bisherige EXE nun zuerst unter einem eigenen Namen. Eine blockierte ältere Rückfalldatei bleibt erhalten und hält den erfolgreichen Austausch nicht mehr auf.
+## Hilfe beim Windows-Update
 
 **Bei „Die Datei, die ersetzt werden soll, kann nicht entfernt werden“:** MeeriDEX schließen und den [aktuellen Windows-Installer](https://github.com/Coupe5E/MerriDex/releases/download/v2.0.26/MeeriDEX-Setup.exe) einmal über die bestehende Installation laufen lassen. Dadurch wird auch der geschützte Starthelfer aktualisiert. Die Programm-EXE allein aktualisiert diesen Helfer nicht. Die vorhandene Kartei wird weiterverwendet.
-
-**Gut versorgt – jetzt auch unterwegs:** In Companion lassen sich Befunde, Beobachtungen und Behandlungen direkt in der **Krankenstation** anlegen, bearbeiten und nach Bestätigung entfernen. Tierauswahl, Verlaufssuche, Statusfilter und eine Familienansicht für Vorfahren/Nachkommen helfen beim Nachsehen. Aus dem Tierprofil führt ein Knopf direkt zum richtigen Meeri. Der bekannte Pixellook bleibt; Eingaben und Verläufe sind gut lesbar.
-
-Gesundheitseinträge reisen beim WLAN-Sync mit. Änderungen auf beiden Geräten werden weiterhin als Tierprofil-Konflikt am PC ausgewählt. Companion **2.0.19 benötigt Windows ab 2.0.25 für den WLAN-Abgleich**. Verpaarungen und Zuchtgruppen bleiben auf beiden Geräten bearbeitbar.
-
-Reguläre Windows-Updates laden weiterhin **MeeriDEX.exe**. Das Setup bleibt für Erstinstallation und ausdrücklich gewählte Reparatur; es wird kein allgemeiner Installer-Zwang eingeführt.
-
-[Windows-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/v2.0.26) · [Android-Änderungen](https://github.com/Coupe5E/MerriDex/releases/tag/companion-v2.0.19) · [Handbuch](docs/Handbuch.md)
 
 ## Ein Blick in dein Meeri-Nest
 
@@ -120,19 +110,20 @@ Unter **Optionen → Kötelparty** ein-/ausschalten und Platz für **1–200 Kö
 
 | Unterwegs | Das kannst du machen |
 | --- | --- |
-| **Tierliste & Profile** | Meeris mit Pixelbild, Name und Geschlecht finden; suchen, filtern und Favoriten markieren. Neue Tiere mit Stammdaten, RFID, Eltern, Rasse, Farbe und Codes anlegen. |
+| **Tierliste & Profile** | Tiere suchen und filtern, Favoriten markieren und Profile mit RFID, Eltern, Rasse und Farbe anlegen. Die vier Reiter führen zu Allgemein, Nachkommen, Notizen und Auszeichnungen. |
 | **Kamera & Fotos** | Mit der Handykamera direkt zum Profil fotografieren oder bestehende Bilder auswählen. Mehrere Fotos pro Tier verwalten; Ausschnitt, Zoom, Drehen und Spiegeln im Fotoeditor anpassen. |
 | **Preise & Auszeichnungen** | Veranstaltungen mit Ort, Datum und Fotos festhalten; Hauptklasse, Rassestandard, Sonderpreise, Unterklasse und Platzierung auswählen oder eigene Angaben eintragen. Einträge bearbeiten und nach Bestätigung löschen. |
 | **Schnell wiegen** | Direkt aus der Liste oder im Profil eine Messung eintragen und den kleinen Gewichtsverlauf ansehen. |
-| **Familie, Würfe & Erinnerungen** | Eltern und Großeltern im mobilen Stammbaum öffnen, Familienprofile ansehen, Würfe erfassen und Merkzettel pflegen. |
+| **Stammbaum** | Drei bis sechs Generationen mit zwei Fingern zoomen. Tiere antippen, um ihr Profil zu öffnen. Angaben für Haupttier und Vorfahren getrennt wählen und Geschwister oder Halbgeschwister einblenden. |
 | **Züchterprofil & Vorgaben** | Das übertragene PC-Züchterprofil ansehen und Zuchtname sowie Geburtsort für neue Tiere vorbelegen. |
 | **Adressbuch & Vorschläge** | Züchterkontakte unterwegs pflegen, im Tierprofil auswählen und per WLAN mit dem PC abgleichen. Wiederkehrende Eingaben direkt aus Vorschlägen übernehmen. |
-| **Finanzen** | Kosten und frei benennbare Einnahmen unterwegs erfassen, bearbeiten oder löschen und mit MeeriDEX am PC abgleichen. |
+| **Abgabe** | Tiere vormerken, Abgaben mit Datum, Preis, Gewicht und Kontakt erfassen, bearbeiten oder nach Bestätigung zurücknehmen. |
+| **Finanzen** | Kosten und Einnahmen erfassen, bearbeiten oder löschen und mit dem PC abgleichen. Abgabe und Finanzen verwenden denselben Verkaufspreis. |
 | **Verpaarungen & Zuchtgruppen** | Käfige, Zeiträume und Gruppenzuordnungen mobil bearbeiten; Würfe direkt erfassen, beendete Verpaarungen archivieren und Gruppen nach Bestätigung löschen. Mehrere Zuchtgruppen pro Tier und beidseitiger Sync. |
 | **Krankenstation** | Befunde, Beobachtungen und Behandlungen anlegen, bearbeiten oder nach Bestätigung entfernen. Verlaufssuche, Statusfilter, Familienansicht und WLAN-Abgleich mit Windows. |
 | **Menü, WLAN & Updates** | Hauptbereiche wie am PC, Werkzeuge unter Optionen. Lokal arbeiten, später mit dem PC abgleichen und neue APK-Versionen über die App laden. |
 
-**Die beiden ergänzen sich:** Größere grafische Stammbäume, PDF-Ausgabe und das vollständige WurfOrakel gehören zum Desktop. Verpaarungen und Zuchtgruppen bearbeitest du nun auf beiden Geräten. Krankenverläufe lassen sich unterwegs anlegen, bearbeiten und entfernen; bestehende Abgabedaten lassen sich nachlesen. Kontakte der übernehmenden Person können in Companion bearbeitet werden. Das vollständige Züchterprofil wird am PC gepflegt. Companion ist derzeit für Android erhältlich; eine iPhone-Version gibt es nicht.
+**Am PC** kannst du außerdem A4-Stammbäume und PDFs erstellen, das vollständige WurfOrakel nutzen und dein Züchterprofil pflegen. Companion ist für Android erhältlich.
 
 <details>
 <summary><strong>Android installieren oder aktualisieren?</strong></summary>
@@ -147,7 +138,7 @@ Für Updates die neue APK über die vorhandene App installieren. **Nicht vorher 
 
 ## PC & Handy zusammenbringen
 
-**Im selben privaten WLAN, ohne Cloud-Konto für deine Tierkartei.** Companion 2.0.18 benötigt Windows ab 2.0.25 für den WLAN-Abgleich. Für frei erfasste Einnahmen bitte Windows ab 2.0.14 und Companion ab 2.0.10 verwenden. Ein PC am LAN-Kabel im selben Heimnetz funktioniert ebenfalls.
+**Im selben privaten WLAN, ohne Cloud-Konto für deine Tierkartei.** Companion 2.0.20 benötigt Windows ab 2.0.25 für den WLAN-Abgleich. Für frei erfasste Einnahmen bitte Windows ab 2.0.14 und Companion ab 2.0.10 verwenden. Ein PC am LAN-Kabel im selben Heimnetz funktioniert ebenfalls.
 
 1. Am PC **Sync** öffnen und das Fenster offen lassen.
 2. In Companion das Menü öffnen, **Mit PC synchronisieren** wählen und bei der ersten Verbindung den PC-QR-Code scannen.
@@ -184,4 +175,4 @@ MeeriDEX und Companion sind **Closed Source**. Dieses öffentliche Repository is
 
 Die ältere Schreibweise in der GitHub-Adresse bleibt wegen der Update-Kompatibilität erhalten.
 
-*Stand: 10.12.2026 · Windows 2.0.25 · Companion 2.0.18 · [Alle Releases](https://github.com/Coupe5E/MerriDex/releases)*
+*Stand: 14.12.2026 · Windows 2.0.26 · Companion 2.0.20 · [Alle Releases](https://github.com/Coupe5E/MerriDex/releases)*
