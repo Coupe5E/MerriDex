@@ -358,7 +358,7 @@ Keine persönlichen Tierkarteien, Datenbanken, Kontaktdaten, Zugriffsschlüssel 
 
 **Gewichte aus MeeriPro3:** Einzelne unplausible Messungen verhindern nicht die Übernahme der übrigen Tiere. Fehlende oder ungültige Datumsangaben, Messungen vor Geburt oder in der Zukunft, Gewichte außerhalb von über 0 bis 10000 g und zusätzliche Messungen am selben Tag werden mit Hinweis zur Nachprüfung erhalten. Die Originalwerte stehen in den Tiernotizen und im Importbericht; gültige Messungen werden ins Gewichtsarchiv übernommen. Es werden keine Datums- oder Gewichtswerte geraten.
 
-*Stand 14.12.2026 · MeeriDEX 2.0.27 / Companion 2.0.21.*
+*Stand 26.12.2026 · MeeriDEX 2.0.28 / Companion 2.0.21.*
 
 
 ## Genetik verstehen und WurfOrakel
@@ -480,6 +480,15 @@ Companion 2.0.13 kann Wurffotos auch dann speichern und entfernen, wenn zum Wurf
 ## Jungtiere verwalten und Zuchtbuchnummern prüfen
 
 Windows 2.0.17 verwendet pro Wurf einen gemeinsamen Einstieg **Jungtiere verwalten**. Dort Namen, Geschlecht, Geburtsgewicht, Rasse, Farbe, Zuchtbuchnummer, Chip und Zuordnung gemeinsam bearbeiten. Über **Profil / Fotos** in der Tierzeile öffnest du das einzelne Profil. Ungespeicherte Eingaben werden davor nur auf ausdrückliche Bestätigung übernommen. Wurffotos ergänzt du unter **Wurf bearbeiten → Wurffoto → Foto auswählen → Wurf speichern**. Eine reine Wurfstatistik benötigt noch keine Jungtierprofile. Eine laufende Verpaarung wird nur bei ausdrücklich ausgewähltem Trenntermin beendet.
+
+**Zuordnung im Wurf ab Windows 2.0.28**
+
+- Wähle **Jungtier im Wurf**, wenn du noch nicht entschieden hast, oder **Meine Meeris** für die Übernahme in deinen Bestand.
+- Mit **Zur Abgabe** merkst du ein Tier vor. Bei **Abgegeben** öffnet sich der Dialog für das Abgabedatum. Dort kannst du auch Gewicht, Preis und Kontakt eintragen.
+- Bei **MeeriHimmel** trägst du den Todestag ein. Die Todesursache ist freiwillig. Die Geburtsbilanz bleibt erhalten.
+- **Stammbaumtier** verschiebt das Jungtier nach einer Bestätigung zu den Stammbaumtieren. Es bleibt mit dem Wurf verknüpft.
+
+Klicke im Dialog auf **Übernehmen** und anschließend auf **Alle Jungtiere speichern**. Bei **Abbrechen** bleibt die vorherige Zuordnung bestehen. Solange du den Wurf noch bearbeitest, kannst du die Zeile auswählen und über **Todestag ändern** oder **Abgabe ändern** nachbessern. Bereits gespeicherte Abgaben und Sterbefälle bearbeitest du unter **Abgabe** bzw. **MeeriHimmel**.
 
 Ab Windows 2.0.17 und Companion 2.0.14 warnt die manuelle Speicherung bei einer neu vergebenen oder geänderten, bereits benutzten Zuchtbuchnummer. Der Hinweis nennt die Meeris; **Nummer prüfen** führt zurück, **Trotzdem speichern** erlaubt die bewusste doppelte Vergabe. Führende Nullen bleiben erhalten. Die Prüfung berücksichtigt Groß-/Kleinschreibung und Leerzeichen am Rand, schließt das eigene Tier aus und umfasst lokal bekannte Tiere aller Bereiche. Sie reserviert keine Nummern zwischen Geräten. Unveränderte ältere Doppelnummern bleiben bei anderen Bearbeitungen, Import und Sync nutzbar.
 
